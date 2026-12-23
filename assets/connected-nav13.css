@@ -1,0 +1,125 @@
+/* A small, in-flow connection strip; operational navigation remains unchanged. */
+.oc13-workspace-nav {
+  box-sizing: border-box;
+  position: static;
+  width: 100%;
+  min-width: 0;
+  padding: 5px 28px;
+  border-bottom: 1px solid #dce5dc;
+  background: #f5f8f3;
+  color: #234f40;
+  font-family: inherit;
+  font-size: 14px;
+  line-height: 1.25;
+}
+.oc13-workspace-row {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 4px 8px;
+  min-width: 0;
+}
+.oc13-workspace-link,
+.oc13-workspace-picker > summary,
+.oc13-workspace-option {
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  max-width: 100%;
+  padding: 8px 10px;
+  border-radius: 8px;
+  color: inherit;
+  font: inherit;
+  font-weight: 600;
+  text-decoration: none;
+  overflow-wrap: anywhere;
+  cursor: pointer;
+}
+.oc13-workspace-link:hover,
+.oc13-workspace-picker > summary:hover,
+.oc13-workspace-option:hover { background: #e8efe4; }
+.oc13-workspace-nav a:focus-visible,
+.oc13-workspace-picker > summary:focus-visible {
+  outline: 2px solid #2c7257;
+  outline-offset: 2px;
+}
+.oc13-workspace-picker {
+  min-width: 0;
+  max-width: 100%;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+}
+.oc13-workspace-picker > summary {
+  white-space: nowrap;
+  list-style: none;
+  gap: 7px;
+}
+.oc13-workspace-picker[open] { flex: 1 0 100%; }
+.oc13-workspace-picker[open] > summary { width: max-content; }
+.oc13-workspace-picker > summary::-webkit-details-marker { display: none; }
+.oc13-workspace-picker > summary::after {
+  content: '';
+  width: 6px;
+  height: 6px;
+  border: solid currentColor;
+  border-width: 0 1.6px 1.6px 0;
+  transform: translateY(-2px) rotate(45deg);
+  transition: transform .16s ease;
+}
+.oc13-workspace-picker[open] > summary::after { transform: translateY(2px) rotate(225deg); }
+.oc13-workspace-saved {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  min-height: 44px;
+  margin-left: auto;
+  padding: 8px 10px;
+  border: 0;
+  border-radius: 8px;
+  background: transparent;
+  color: #55705f;
+  font: inherit;
+  font-size: 13px;
+  cursor: pointer;
+}
+.oc13-workspace-saved::before { content: ''; width: 7px; height: 7px; border-radius: 50%; background: #5a9a72; }
+.oc13-workspace-saved[data-state="error"]::before { background: #b9582f; }
+.oc13-workspace-saved[data-state="pending"]::before { background: #c39a2c; }
+.oc13-workspace-saved:hover { background: #e8efe4; }
+.oc13-workspace-saved:focus-visible { outline: 2px solid #2c7257; outline-offset: 2px; }
+.oc13-workspace-options {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(180px, 100%), 1fr));
+  gap: 6px;
+  padding: 6px 0 8px;
+}
+.oc13-workspace-option {
+  justify-content: flex-start;
+  min-height: 44px;
+  border: 1px solid #dce5dc;
+  background: #fff;
+}
+.oc13-workspace-option[aria-current="page"] {
+  color: #fff;
+  background: #1b4a3a;
+  border-color: #1b4a3a;
+}
+@media (max-width: 600px) {
+  .oc13-workspace-nav { padding: 4px 10px; }
+  .oc13-workspace-row { gap: 2px 3px; }
+  .oc13-workspace-row .oc13-workspace-saved.oc13-workspace-saved { font-size: 0 !important; min-width: 40px; justify-content: center; padding-inline: 6px; gap: 0; }
+  .oc13-workspace-saved::before { width: 9px; height: 9px; }
+  .oc13-workspace-link,
+  .oc13-workspace-picker > summary { padding-inline: 7px; }
+  .oc13-workspace-options { grid-template-columns: 1fr; }
+}
+@media (max-width: 760px) {
+  /* The park's existing Tasks / Approvals / Security row occupies these 47px. */
+  .aq-shell.aq-management-shell .oc13-workspace-nav { margin-top: 47px; }
+  .aq-shell.aq-management-shell .oc13-workspace-nav + .content { padding-top: 10px; }
+}
+@media print { .oc13-workspace-nav { display: none; } }

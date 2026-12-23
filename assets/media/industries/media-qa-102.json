@@ -1,0 +1,145 @@
+{
+  "release": "10.2",
+  "captioned_silent": true,
+  "source": "Actual interactive architectural model captures",
+  "films": [
+    {
+      "slug": "restaurant",
+      "status": "verified",
+      "bytes": 2867472,
+      "width": 1280,
+      "height": 720,
+      "fps": 24,
+      "duration_seconds": 36,
+      "frames": 864,
+      "codec": "h264",
+      "pixel_format": "yuv420p",
+      "audio": "none",
+      "caption_cues": 4,
+      "full_decode": "pass",
+      "faststart": true,
+      "source_captures": [
+        "restaurant-explorer-102.jpg",
+        "restaurant-step1-102.jpg",
+        "restaurant-step2-102.jpg",
+        "restaurant-step1-102.jpg",
+        "restaurant-step4-102.jpg"
+      ]
+    },
+    {
+      "slug": "retail",
+      "status": "verified",
+      "bytes": 2134149,
+      "width": 1280,
+      "height": 720,
+      "fps": 24,
+      "duration_seconds": 36,
+      "frames": 864,
+      "codec": "h264",
+      "pixel_format": "yuv420p",
+      "audio": "none",
+      "caption_cues": 4,
+      "full_decode": "pass",
+      "faststart": true,
+      "source_captures": [
+        "retail-explorer-102.jpg",
+        "retail-step1-102.jpg",
+        "retail-step2-102.jpg",
+        "retail-step3-102.jpg",
+        "retail-step4-102.jpg"
+      ]
+    },
+    {
+      "slug": "manufacturing",
+      "status": "verified",
+      "bytes": 1734675,
+      "width": 1280,
+      "height": 720,
+      "fps": 24,
+      "duration_seconds": 36,
+      "frames": 864,
+      "codec": "h264",
+      "pixel_format": "yuv420p",
+      "audio": "none",
+      "caption_cues": 4,
+      "full_decode": "pass",
+      "faststart": true,
+      "source_captures": [
+        "manufacturing-explorer-102.jpg",
+        "manufacturing-step1-102.jpg",
+        "manufacturing-step2-102.jpg",
+        "manufacturing-step3-102.jpg",
+        "manufacturing-step4-102.jpg"
+      ]
+    },
+    {
+      "slug": "real-estate",
+      "status": "verified",
+      "bytes": 2239942,
+      "width": 1280,
+      "height": 720,
+      "fps": 24,
+      "duration_seconds": 36,
+      "frames": 864,
+      "codec": "h264",
+      "pixel_format": "yuv420p",
+      "audio": "none",
+      "caption_cues": 4,
+      "full_decode": "pass",
+      "faststart": true,
+      "source_captures": [
+        "real-estate-explorer-102.jpg",
+        "real-estate-step1-102.jpg",
+        "real-estate-step2-102.jpg",
+        "real-estate-step3-102.jpg",
+        "real-estate-step4-102.jpg"
+      ]
+    },
+    {
+      "slug": "government",
+      "status": "verified",
+      "bytes": 1904933,
+      "width": 1280,
+      "height": 720,
+      "fps": 24,
+      "duration_seconds": 36,
+      "frames": 864,
+      "codec": "h264",
+      "pixel_format": "yuv420p",
+      "audio": "none",
+      "caption_cues": 4,
+      "full_decode": "pass",
+      "faststart": true,
+      "source_captures": [
+        "government-explorer-102.jpg",
+        "government-step1-102.jpg",
+        "government-step2-102.jpg",
+        "government-step3-102.jpg",
+        "government-step4-102.jpg"
+      ]
+    },
+    {
+      "slug": "attractions",
+      "status": "verified",
+      "bytes": 1910477,
+      "width": 1280,
+      "height": 720,
+      "fps": 24,
+      "duration_seconds": 36,
+      "frames": 864,
+      "codec": "h264",
+      "pixel_format": "yuv420p",
+      "audio": "none",
+      "caption_cues": 4,
+      "full_decode": "pass",
+      "faststart": true,
+      "source_captures": [
+        "attractions-explorer-102.jpg",
+        "attractions-step1-102.jpg",
+        "attractions-step2-102.jpg",
+        "attractions-step3-102.jpg",
+        "attractions-step4-102.jpg"
+      ]
+    }
+  ]
+}

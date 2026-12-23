@@ -1,0 +1,188 @@
+{
+  "release": "10.2",
+  "availability": "All six industry versions are coming soon. Interactive architectural concepts and workflow guides, not industry software demos.",
+  "format": {
+    "width": 1280,
+    "height": 720,
+    "fps": 24,
+    "duration_seconds": 36,
+    "audio": "none",
+    "captions": "English"
+  },
+  "films": [
+    {
+      "slug": "restaurant",
+      "title": "Restaurants",
+      "src": "/orbit-objectives-review/assets/media/industries/restaurant-guide-102.mp4",
+      "poster": "/orbit-objectives-review/assets/media/industries/restaurant-guide-102.jpg",
+      "captions": "/orbit-objectives-review/assets/media/industries/restaurant-guide-102.en.vtt",
+      "chapters": [
+        {
+          "start": 0,
+          "title": "See the issue",
+          "role": "Shift lead"
+        },
+        {
+          "start": 9,
+          "title": "Name the owner",
+          "role": "Kitchen lead"
+        },
+        {
+          "start": 18,
+          "title": "Keep people informed",
+          "role": "Floor team"
+        },
+        {
+          "start": 27,
+          "title": "Review the result",
+          "role": "Restaurant manager"
+        }
+      ]
+    },
+    {
+      "slug": "retail",
+      "title": "Retail",
+      "src": "/orbit-objectives-review/assets/media/industries/retail-guide-102.mp4",
+      "poster": "/orbit-objectives-review/assets/media/industries/retail-guide-102.jpg",
+      "captions": "/orbit-objectives-review/assets/media/industries/retail-guide-102.en.vtt",
+      "chapters": [
+        {
+          "start": 0,
+          "title": "See the gap",
+          "role": "Store colleague"
+        },
+        {
+          "start": 9,
+          "title": "Choose the source",
+          "role": "Stock lead"
+        },
+        {
+          "start": 18,
+          "title": "Follow the transfer",
+          "role": "Receiving colleague"
+        },
+        {
+          "start": 27,
+          "title": "Review the branch",
+          "role": "Area manager"
+        }
+      ]
+    },
+    {
+      "slug": "manufacturing",
+      "title": "Manufacturing",
+      "src": "/orbit-objectives-review/assets/media/industries/manufacturing-guide-102.mp4",
+      "poster": "/orbit-objectives-review/assets/media/industries/manufacturing-guide-102.jpg",
+      "captions": "/orbit-objectives-review/assets/media/industries/manufacturing-guide-102.en.vtt",
+      "chapters": [
+        {
+          "start": 0,
+          "title": "Raise the exception",
+          "role": "Quality inspector"
+        },
+        {
+          "start": 9,
+          "title": "Assign the response",
+          "role": "Production supervisor"
+        },
+        {
+          "start": 18,
+          "title": "Record the action",
+          "role": "Assigned technician"
+        },
+        {
+          "start": 27,
+          "title": "Verify the outcome",
+          "role": "Quality reviewer"
+        }
+      ]
+    },
+    {
+      "slug": "real-estate",
+      "title": "Real estate",
+      "src": "/orbit-objectives-review/assets/media/industries/real-estate-guide-102.mp4",
+      "poster": "/orbit-objectives-review/assets/media/industries/real-estate-guide-102.jpg",
+      "captions": "/orbit-objectives-review/assets/media/industries/real-estate-guide-102.en.vtt",
+      "chapters": [
+        {
+          "start": 0,
+          "title": "Locate the request",
+          "role": "Property coordinator"
+        },
+        {
+          "start": 9,
+          "title": "Assign the visit",
+          "role": "Property manager"
+        },
+        {
+          "start": 18,
+          "title": "Record the work",
+          "role": "Service technician"
+        },
+        {
+          "start": 27,
+          "title": "Confirm the outcome",
+          "role": "Property manager"
+        }
+      ]
+    },
+    {
+      "slug": "government",
+      "title": "Government",
+      "src": "/orbit-objectives-review/assets/media/industries/government-guide-102.mp4",
+      "poster": "/orbit-objectives-review/assets/media/industries/government-guide-102.jpg",
+      "captions": "/orbit-objectives-review/assets/media/industries/government-guide-102.en.vtt",
+      "chapters": [
+        {
+          "start": 0,
+          "title": "Record the location",
+          "role": "Service officer"
+        },
+        {
+          "start": 9,
+          "title": "Route the work",
+          "role": "Department coordinator"
+        },
+        {
+          "start": 18,
+          "title": "Record the visit",
+          "role": "Field team"
+        },
+        {
+          "start": 27,
+          "title": "Review and update",
+          "role": "Department reviewer"
+        }
+      ]
+    },
+    {
+      "slug": "attractions",
+      "title": "Attractions & leisure",
+      "src": "/orbit-objectives-review/assets/media/industries/attractions-guide-102.mp4",
+      "poster": "/orbit-objectives-review/assets/media/industries/attractions-guide-102.jpg",
+      "captions": "/orbit-objectives-review/assets/media/industries/attractions-guide-102.en.vtt",
+      "chapters": [
+        {
+          "start": 0,
+          "title": "Locate the issue",
+          "role": "Guest-area colleague"
+        },
+        {
+          "start": 9,
+          "title": "Coordinate the response",
+          "role": "Operations lead"
+        },
+        {
+          "start": 18,
+          "title": "Record the action",
+          "role": "Assigned team"
+        },
+        {
+          "start": 27,
+          "title": "Review the handover",
+          "role": "Duty manager"
+        }
+      ]
+    }
+  ]
+}

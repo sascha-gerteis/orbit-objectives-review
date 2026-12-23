@@ -1,0 +1,14 @@
+/* Hospitality 10.2: concise copy with optional implementation detail. */
+body[data-page="hospitality"] .hp-hero-note{margin-top:18px}
+body[data-page="hospitality"] .buyer-role-copy p{max-width:42ch}
+body[data-page="hospitality"] .buyer-demo-note{max-width:80ch}
+body[data-page="hospitality"] .buyer-doc-heading{margin-top:40px}
+.hp-setup-details{margin-top:24px;border:1px solid #cfddd6;border-radius:14px;background:#fff;color:#143c33;overflow:hidden}
+.hp-setup-details summary{padding:19px 24px;font-size:16px;font-weight:700;cursor:pointer;min-height:56px;line-height:1.4}
+.hp-setup-details summary:focus-visible{outline:3px solid #356d59;outline-offset:-4px;border-radius:12px}
+.hp-setup-details[open] summary{border-bottom:1px solid #dfE8e2}
+.hp-setup-body{padding:19px 24px 23px}
+.hp-setup-body>p{max-width:78ch;margin:0;color:#536b61;font-size:16px;line-height:1.65}
+.hp-setup-links{display:flex;flex-wrap:wrap;gap:14px 26px;margin-top:18px}
+.hp-setup-links a{font-size:15px;line-height:1.5;font-weight:700;padding:4px 0;text-decoration:underline;text-underline-offset:4px}
+@media(max-width:600px){.hp-setup-details summary{padding:17px 18px}.hp-setup-body{padding:17px 18px 20px}.hp-setup-links{gap:10px 20px}.hp-setup-links a{min-height:44px;display:inline-flex;align-items:center}}

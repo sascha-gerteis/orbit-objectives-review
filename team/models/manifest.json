@@ -1,0 +1,105 @@
+{
+  "generatedAt": "2026-12-17T11:48:29.989695+00:00",
+  "runtime": {
+    "file": "viewer.js",
+    "bytes": 665990,
+    "sha256": "a3834091d4c5233e79097b1e29f335f68a5628f0838fc918d7a1b73af2d92425",
+    "networkDependencies": 0,
+    "format": "Classic-script IIFE; inline CSS and vendored Three.js r170"
+  },
+  "models": [
+    {
+      "id": "city",
+      "rooms": 80,
+      "geometry": {
+        "elements": 2797,
+        "triangles": 93810,
+        "windows": 80,
+        "rooms": 80,
+        "vegetation": 7
+      },
+      "poster": {
+        "file": "posters/city.jpg",
+        "bytes": 149331,
+        "sha256": "3cb5174459b1c257023641c10139b6e418a72b11aee65e9f9751b18e6eea2366"
+      },
+      "export": {
+        "file": "exports/city-architectural-model.glb",
+        "bytes": 1182668,
+        "sha256": "3043b1c302f1ff052e72e9d30b7426c555ea0ab11325459006331490e0a52e9a"
+      }
+    },
+    {
+      "id": "azure",
+      "rooms": 180,
+      "geometry": {
+        "elements": 3225,
+        "triangles": 302042,
+        "windows": 180,
+        "rooms": 180,
+        "vegetation": 16
+      },
+      "poster": {
+        "file": "posters/azure.jpg",
+        "bytes": 167017,
+        "sha256": "c6b98efd9da4352e7d31a086c955e3aeab929d61482690b980f1a2a3c3708152"
+      },
+      "export": {
+        "file": "exports/azure-architectural-model.glb",
+        "bytes": 2711156,
+        "sha256": "186aabadb28eb78a77427a93b9efa05d52b46cb183beed56716dc8097d302a9e"
+      }
+    },
+    {
+      "id": "grand",
+      "rooms": 280,
+      "geometry": {
+        "elements": 7755,
+        "triangles": 381880,
+        "windows": 280,
+        "rooms": 280,
+        "vegetation": 19
+      },
+      "poster": {
+        "file": "posters/grand.jpg",
+        "bytes": 149127,
+        "sha256": "75e50bf09976aed901a842af7e89aa32a839c0cbb3f868158f2e85d2678aed1d"
+      },
+      "export": {
+        "file": "exports/grand-architectural-model.glb",
+        "bytes": 2556140,
+        "sha256": "a6a60984253375278d09a8863929e20fce0e66675da8bf7bc49fc52478da4958"
+      }
+    },
+    {
+      "id": "azure-original",
+      "rooms": 180,
+      "geometry": {
+        "elements": 4,
+        "triangles": 128541,
+        "windows": 0,
+        "rooms": 180,
+        "vegetation": 0
+      },
+      "poster": {
+        "file": "posters/azure-original.jpg",
+        "bytes": 202150,
+        "sha256": "4d382fe658de0945c8761f6b23ce8c1fb7e37ab191fc33127bcc271939b1e4fc"
+      },
+      "export": {
+        "file": "exports/azure-original-architectural-model.glb",
+        "bytes": 13886708,
+        "sha256": "5076dadd1494debd5a089e802160837e93043eb6f38e5f2128f5bce3aa6d29bc"
+      }
+    }
+  ],
+  "verification": {
+    "coreChecks": 26,
+    "fallbackChecks": 23,
+    "integrationChecks": 4,
+    "coreErrors": 0,
+    "fallbackErrors": 0,
+    "integrationErrors": 0
+  },
+  "preservedOriginalMeshSha256": "a3d38b319b3f9b33e5feef6603e1d8248b83abd9e967b9c833084430d2c64114"
+}

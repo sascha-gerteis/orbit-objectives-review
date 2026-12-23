@@ -1,0 +1,55 @@
+{
+  "syntax": [
+    {
+      "file": "work/app.js",
+      "exit_code": 0,
+      "errors": ""
+    },
+    {
+      "file": "work/experience12.mjs",
+      "exit_code": 0,
+      "errors": ""
+    },
+    {
+      "file": "work/assistant13.mjs",
+      "exit_code": 0,
+      "errors": ""
+    },
+    {
+      "file": "work/finance11.mjs",
+      "exit_code": 0,
+      "errors": ""
+    },
+    {
+      "file": "../shared12/financial-model.mjs",
+      "exit_code": 0,
+      "errors": ""
+    }
+  ],
+  "suites": [
+    {
+      "file": "work/test-assistant13.mjs",
+      "exit_code": 0,
+      "output": "PASS Owner leave answer includes four names and distinguishes three away now\nPASS Owner attendance equals source records and keeps unknown attendance\nPASS FOC answer calculates actual use, named beneficiaries, separate cost\nPASS FOC answer reads updated redemptions, not fixed response strings\nPASS Service charge gives exact pool, period and draft status\nPASS Employee FOC answers only own ledger transactions\nPASS Employee named coworker FOC question is explicitly denied\nPASS Employee service charge includes own allocation and no peer statements\nPASS Employee coworker leave query is denied\nPASS Employee operational task answer stays within authorized state\nPASS Decision answer reconciles work, leave and purchase queues\nPASS Overdue tasks honor the sample clock\nPASS Employee financial projection access denied before remote fallback\nPASS Owner financial projection contains calculated amounts and period\nPASS Cash answer includes current model balances\nPASS Employee cannot query park sales pipeline\nPASS Sales employee can query its commercial data\nPASS Camera question does not invent a live feed\nPASS Employee incidents answer includes only role-visible cases\nPASS Named employee role question resolves the actual reporting line\nPASS How-to question describes the real leave request route\nPASS Previous-month service charge does not silently substitute current pool\nPASS Different operating date does not substitute today staffing\nPASS Current-period financial question still answers after date guard\nPASS Unsupported question stays honest\nPASS Optional AI context contains only own task summaries for staff\nPASS Owner questions and typed input appear before the park visual\nPASS Ask modal contains editable question field and real submit control\nAssistant and essentials checks: 28\n",
+      "errors": ""
+    },
+    {
+      "file": "work/test-benefit-eligibility13.mjs",
+      "exit_code": 0,
+      "output": "PASS New park seed retains126profiles but only125positive eligible employees\nPASS Owner exclusion keeps exact pool and cent reconciliation\nPASS Owner excluded from new FOC choices while preserving existing seeded benefits\nPASS FOC request cannot grant staff benefit to owner representative\nPASS Untouched legacy draft corrects eligibility without changing pool or FOC\nPASS Legacy draft migration is idempotent\nPASS Legacy approved period and126-person allocations stay unchanged\nPASS Legacy locked period and126-person allocations stay unchanged\nPASS Legacy partially_paid period and126-person allocations stay unchanged\nPASS Legacy paid period and126-person allocations stay unchanged\nPASS A manually edited draft is not silently rewritten\nPASS Hotel sample seeds are untouched by park-only exclusion\nBenefit eligibility checks: 12\n",
+      "errors": ""
+    },
+    {
+      "file": "work/test-render12.mjs",
+      "exit_code": 0,
+      "output": "PASS Owner Today renders complete HTML\nPASS Owner People renders complete HTML\nPASS Owner Operations renders complete HTML\nPASS Owner Sales & Marketing renders complete HTML\nPASS Owner Money renders complete HTML\nPASS Owner Reports renders complete HTML\nPASS Owner Tasks renders complete HTML\nPASS Owner Approvals renders complete HTML\nPASS Owner Security renders complete HTML\nPASS People exposes leave, coverage and organisation at one level\nPASS Tasks renders twenty matching records, then next page is accessible\nPASS Second task page differs from first and remains complete\nPASS Organisation follows real manager links and contains no empty labels\nPASS Leave explains partial days and overnight intervals\nPASS Unknown attendance stays visible instead of silently becoming zero\nPASS Employee Today renders\nPASS Employee My Tools renders\nPASS Employee Schedule renders\nPASS Employee My Team renders\nPASS Security employee gets canonical cases and patrols in My Tools\nPASS HR employee receives an actual leave decision list\nRender checks: 21\n",
+      "errors": ""
+    },
+    {
+      "file": "tests/finance11.test.mjs",
+      "exit_code": 0,
+      "output": "\u2714 actuals use one coherent source and include closed-day costs (17.431879ms)\n\u2714 reconciliation detects offsetting errors rather than trusting net difference (2.872258ms)\n\u2714 forecast is January\u2013December 2027 with reconciled monthly components (2.773153ms)\n\u2714 operating calendar counts weekly closure and additional closure once (2.023919ms)\n\u2714 complimentary attendance adds no admission revenue (1.618811ms)\n\u2714 zero visitor volume retains fixed costs and does not invent admission sales (0.720101ms)\n\u2714 a fully closed month has no visits or event revenue but fixed costs continue (1.15525ms)\n\u2714 monthly profile changes only the selected attendance profile month (2.067027ms)\n\u2714 low/base/high scenarios and independent budgets are distinct (5.471546ms)\n\u2714 cash includes 91 days, 13 continuous weeks and exact balance equations (4.336354ms)\n\u2714 zero-lag collections and payments reconcile to earned revenue and costs (2.221354ms)\n\u2714 long payment lags preserve unpaid balances beyond the 13-week window (1.284633ms)\n\u2714 capex is paid only on enabled dates inside the cash window and never enters operating result (1.940488ms)\n\u2714 integer-cent allocation preserves small monthly amounts exactly (1.339439ms)\n\u2714 assumptions reject invalid dates, infinite growth and invalid percentages (1.395293ms)\n\u2714 CSV has quoted fields, metadata and inert formula-like labels (0.473748ms)\n\u2714 persist merges from the latest saved plan and never touches Hospitality data (0.347121ms)\n\u2714 storage failure is reported without modifying the previous plan (0.297926ms)\n\u2714 UI contract renders all six views and dispatches only its own actions (104.180364ms)\n\u2714 integration sample closes match component totals and the forecast contract (9.329205ms)\n\u2714 default numeric form values satisfy their browser range and step constraints (13.927144ms)\n\u2714 inline assumptions survive shell refresh and are applied only after save (17.337453ms)\n\u2714 cross-tab finance refresh respects an open editor or modal (0.440514ms)\n\u2714 finance view restores per tab, accepts only known views and tolerates blocked session storage (57.982539ms)\n\u2139 tests 24\n\u2139 suites 0\n\u2139 pass 24\n\u2139 fail 0\n\u2139 cancelled 0\n\u2139 skipped 0\n\u2139 todo 0\n\u2139 duration_ms 263.464953\n",
+      "errors": ""
+    }
+  ]
+}

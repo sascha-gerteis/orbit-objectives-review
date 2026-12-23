@@ -1,0 +1,586 @@
+{
+  "release": "10.1",
+  "format": "Captioned walkthroughs: overview refreshed 10.1; four retained workflow films recorded in 10.0.",
+  "films": {
+    "overview-10": {
+      "release": "10.1",
+      "title": "The complete experience",
+      "duration": 72,
+      "chapters": [
+        {
+          "start": 0,
+          "end": 12,
+          "title": "One website. The whole idea.",
+          "instructions_en": [
+            "Start at the main ORBIT website and choose an industry. Hospitality contains the complete hotel experience.",
+            "All other industries are coming soon. Their visual guides explain planned workflows; Hospitality has the two available demos."
+          ],
+          "instructions_th": [
+            "เริ่มที่เว็บไซต์ ORBIT แล้วเลือกอุตสาหกรรม หน้าธุรกิจโรงแรมรวมภาพรวมของระบบไว้ในที่เดียว",
+            "อุตสาหกรรมอื่นกำลังจะมา ขณะนี้มีคู่มือภาพอธิบายแนวคิด ส่วนธุรกิจโรงแรมมีเดโมเจ้าของและทีมงานให้ลอง"
+          ],
+          "source": "ORBIT_10_1_Website.jpg",
+          "fallback": false,
+          "crop": null
+        },
+        {
+          "start": 12,
+          "end": 24,
+          "title": "Watch, read or try.",
+          "instructions_en": [
+            "Open the Hospitality page to find both demos, current walkthroughs and the product guide.",
+            "The original promotional film is also available and is labeled as an earlier concept."
+          ],
+          "instructions_th": [
+            "เปิดหน้าธุรกิจโรงแรมเพื่อดูเดโมทั้งสอง วิดีโอแนะนำรุ่นปัจจุบัน และคู่มือผลิตภัณฑ์",
+            "วิดีโอประชาสัมพันธ์ต้นฉบับยังมีให้ชม โดยระบุชัดเจนว่าเป็นแนวคิดจากรุ่นก่อน"
+          ],
+          "source": "ORBIT_10_1_Hospitality.jpg",
+          "fallback": false,
+          "crop": null
+        },
+        {
+          "start": 24,
+          "end": 36,
+          "title": "Management starts with decisions.",
+          "instructions_en": [
+            "The owner overview brings results and priorities together. Employees, projections, approvals and reports are at the top.",
+            "Choose the hotel scope, then open the record behind a result or an item needing attention."
+          ],
+          "instructions_th": [
+            "ภาพรวมเจ้าของรวมผลลัพธ์และเรื่องสำคัญไว้ด้วยกัน ด้านบนมีพนักงาน ประมาณการ การอนุมัติ และรายงาน",
+            "เลือกขอบเขตโรงแรม แล้วเปิดข้อมูลต้นทางของผลลัพธ์หรือรายการที่ต้องติดตาม"
+          ],
+          "source": "ORBIT_10_1_Owner_Overview.jpg",
+          "fallback": false,
+          "crop": null
+        },
+        {
+          "start": 36,
+          "end": 48,
+          "title": "Know who does what.",
+          "instructions_en": [
+            "The directory connects each person to a role, responsibility, manager and current work.",
+            "Filter by hotel, department or work status. Open a person for the full responsibility and assignment detail."
+          ],
+          "instructions_th": [
+            "รายชื่อพนักงานเชื่อมแต่ละคนกับตำแหน่ง หน้าที่ ผู้จัดการ และงานปัจจุบัน",
+            "กรองตามโรงแรม แผนก หรือสถานะงาน เปิดข้อมูลบุคคลเพื่อดูหน้าที่และรายละเอียดงานที่ได้รับ"
+          ],
+          "source": "ORBIT_10_1_Employee_Directory.jpg",
+          "fallback": false,
+          "crop": null
+        },
+        {
+          "start": 48,
+          "end": 60,
+          "title": "Give the team a clear next step.",
+          "instructions_en": [
+            "Today shows the goal, the next task and relevant tools. Department data stays close to the work.",
+            "The team has four sections: Today, My Department, Schedule and My Team."
+          ],
+          "instructions_th": [
+            "หน้าวันนี้แสดงเป้าหมาย งานถัดไป และเครื่องมือที่เกี่ยวข้อง ข้อมูลแผนกอยู่ใกล้กับงานที่ต้องทำ",
+            "ทีมงานมีสี่ส่วนหลัก ได้แก่ วันนี้ แผนกของฉัน ตารางงาน และทีมของฉัน"
+          ],
+          "source": "ORBIT_10_1_Team_Workspace.jpg",
+          "fallback": false,
+          "crop": null
+        },
+        {
+          "start": 60,
+          "end": 72,
+          "title": "Understand the plan behind the number.",
+          "instructions_en": [
+            "Finance separates closed actuals, draft budgets, twelve-month projections and thirteen-week cash planning.",
+            "These are fictional, browser-local demonstrations. Live data, named accounts and shared deployment are agreed during implementation."
+          ],
+          "instructions_th": [
+            "การเงินแยกผลจริงที่ปิดแล้ว ร่างงบประมาณ ประมาณการสิบสองเดือน และแผนเงินสดสิบสามสัปดาห์",
+            "เดโมใช้ข้อมูลสมมติและบันทึกในเบราว์เซอร์ ข้อมูลจริง บัญชีผู้ใช้ และระบบร่วมกันต้องกำหนดตอนติดตั้ง"
+          ],
+          "source": "ORBIT_10_1_Financial_Planning.jpg",
+          "fallback": false,
+          "crop": null
+        }
+      ],
+      "narration": false,
+      "source_type": "Real screenshots with separate instructional overlays",
+      "encoding": {
+        "duration": 72.0,
+        "width": 1280,
+        "height": 720,
+        "fps": "30/1",
+        "codec": "h264",
+        "pixel_format": "yuv420p",
+        "bytes": 1097694
+      }
+    },
+    "owner-10": {
+      "title": "Management and people",
+      "duration": 72,
+      "chapters": [
+        {
+          "start": 0,
+          "end": 12,
+          "title": "Begin with the priority.",
+          "instructions_en": [
+            "Start with the owner overview. The most useful actions are above the main results.",
+            "Open Employees, Financial projections, Approvals and issues, or the Daily report directly."
+          ],
+          "instructions_th": [
+            "เริ่มที่ภาพรวมเจ้าของ ปุ่มที่ใช้บ่อยอยู่เหนือผลลัพธ์หลัก",
+            "เปิดพนักงาน ประมาณการการเงิน การอนุมัติและปัญหา หรือรายงานประจำวันได้โดยตรง"
+          ],
+          "source": "ORBIT_10_Owner_Overview.jpg",
+          "fallback": false,
+          "crop": null
+        },
+        {
+          "start": 12,
+          "end": 24,
+          "title": "Choose the scope.",
+          "instructions_en": [
+            "Use the property selector to move between all hotels and one hotel. The selected scope follows the view.",
+            "Review the time period and open a result or priority to see its supporting records."
+          ],
+          "instructions_th": [
+            "ใช้ตัวเลือกโรงแรมเพื่อสลับระหว่างทุกโรงแรมกับโรงแรมเดียว มุมมองจะแสดงตามขอบเขตที่เลือก",
+            "ตรวจช่วงเวลา แล้วเปิดผลลัพธ์หรือเรื่องสำคัญเพื่อดูข้อมูลประกอบ"
+          ],
+          "source": "ORBIT_10_Owner_Overview.jpg",
+          "fallback": false,
+          "crop": [
+            0,
+            0,
+            0.99,
+            0.52
+          ]
+        },
+        {
+          "start": 24,
+          "end": 36,
+          "title": "Find every employee.",
+          "instructions_en": [
+            "Open People to search and filter the employee directory. This example shows Azure Bay sales and marketing.",
+            "Cards show role, responsibility, manager and current assignment. Paging keeps the full directory available."
+          ],
+          "instructions_th": [
+            "เปิดส่วนบุคลากรเพื่อค้นหาและกรองรายชื่อ ตัวอย่างนี้แสดงฝ่ายขายและการตลาดของ Azure Bay",
+            "แต่ละบัตรแสดงตำแหน่ง หน้าที่ ผู้จัดการ และงานปัจจุบัน สามารถเปลี่ยนหน้าเพื่อดูรายชื่อทั้งหมด"
+          ],
+          "source": "ORBIT_10_Employee_Directory.jpg",
+          "fallback": false,
+          "crop": null
+        },
+        {
+          "start": 36,
+          "end": 48,
+          "title": "Open the responsibility.",
+          "instructions_en": [
+            "Choose View person to inspect the role brief, reporting line and assigned work in detail.",
+            "Current assignments and operational tasks stay separate, so responsibility and work status remain clear."
+          ],
+          "instructions_th": [
+            "เลือกดูบุคคลเพื่ออ่านรายละเอียดหน้าที่ สายการรายงาน และงานที่ได้รับ",
+            "งานที่มอบหมายกับงานปฏิบัติการแสดงแยกกัน เพื่อให้หน้าที่และสถานะงานชัดเจน"
+          ],
+          "source": "ORBIT_10_Owner_Profile.jpg",
+          "fallback": false,
+          "crop": null
+        },
+        {
+          "start": 48,
+          "end": 60,
+          "title": "Read the shared outcome.",
+          "instructions_en": [
+            "The Daily updates view shows what employees have shared: goal, achievement, learning and any blocker.",
+            "Drafts stay with the employee. Reading or acknowledging an update does not approve the employee task."
+          ],
+          "instructions_th": [
+            "หน้าบันทึกประจำวันแสดงข้อมูลที่พนักงานส่ง ได้แก่ เป้าหมาย ผลสำเร็จ สิ่งที่เรียนรู้ และอุปสรรค",
+            "ร่างยังอยู่กับพนักงาน การอ่านหรือรับทราบบันทึกไม่ได้เป็นการอนุมัติงาน"
+          ],
+          "source": "ORBIT_10_Connected_Daily_Update.jpg",
+          "fallback": false,
+          "crop": null
+        },
+        {
+          "start": 60,
+          "end": 72,
+          "title": "Plan the next decision.",
+          "instructions_en": [
+            "Open Financial projections for conservative, base and optimistic scenarios with editable assumptions.",
+            "Inspect the monthly results, cash planning and calculation checks. Forecasts remain separate from actuals."
+          ],
+          "instructions_th": [
+            "เปิดประมาณการการเงินเพื่อเปรียบเทียบกรณีระมัดระวัง กรณีฐาน และกรณีดี พร้อมสมมติฐานที่แก้ได้",
+            "ตรวจผลรายเดือน แผนเงินสด และการตรวจสูตร โดยแยกประมาณการออกจากผลจริง"
+          ],
+          "source": "ORBIT_10_Financial_Planning.jpg",
+          "fallback": false,
+          "crop": null
+        }
+      ],
+      "narration": false,
+      "source_type": "Real screenshots with separate instructional overlays",
+      "encoding": {
+        "duration": 72.0,
+        "width": 1280,
+        "height": 720,
+        "fps": "30/1",
+        "codec": "h264",
+        "pixel_format": "yuv420p",
+        "bytes": 1024075
+      },
+      "release": "10.0"
+    },
+    "team-10": {
+      "title": "The employee day",
+      "duration": 80,
+      "chapters": [
+        {
+          "start": 0,
+          "end": 10,
+          "title": "Start with today.",
+          "instructions_en": [
+            "Today puts your goal, next task, shift and useful department actions together.",
+            "Open the next task, or use My Department, Schedule and My Team to find the related work."
+          ],
+          "instructions_th": [
+            "หน้าวันนี้รวมเป้าหมาย งานถัดไป กะงาน และปุ่มที่ใช้ในแผนกไว้ด้วยกัน",
+            "เปิดงานถัดไป หรือใช้แผนกของฉัน ตารางงาน และทีมของฉันเพื่อดูข้อมูลที่เกี่ยวข้อง"
+          ],
+          "source": "ORBIT_10_Team_Workspace.jpg",
+          "fallback": false,
+          "crop": null
+        },
+        {
+          "start": 10,
+          "end": 20,
+          "title": "Complete the required checks.",
+          "instructions_en": [
+            "Start the assigned task and complete its required checklist. The responsible person and reviewer remain visible.",
+            "Record what happened and the next action. Use the help or blocker action when the task cannot move forward."
+          ],
+          "instructions_th": [
+            "เริ่มงานที่ได้รับและทำเช็กลิสต์ที่กำหนด ผู้รับผิดชอบและผู้ตรวจยังแสดงให้เห็น",
+            "บันทึกสิ่งที่ทำและขั้นตอนถัดไป หากไปต่อไม่ได้ ให้ระบุว่าต้องการความช่วยเหลือหรือมีอุปสรรค"
+          ],
+          "source": "ORBIT_10_Task_Checklist.jpg",
+          "fallback": false,
+          "crop": null
+        },
+        {
+          "start": 20,
+          "end": 30,
+          "title": "Review confirms completion.",
+          "instructions_en": [
+            "Submit the completed checks and result to the designated reviewer. The reviewer decides whether the task is accepted.",
+            "This captured outcome shows one completed task after review. The employee does not approve their own work."
+          ],
+          "instructions_th": [
+            "ส่งเช็กลิสต์ที่ครบและผลลัพธ์ให้ผู้ตรวจที่กำหนด ผู้ตรวจเป็นคนตัดสินว่าจะรับงานหรือไม่",
+            "ภาพผลลัพธ์นี้แสดงงานที่เสร็จหนึ่งงานหลังการตรวจ พนักงานไม่ได้อนุมัติงานของตนเอง"
+          ],
+          "source": "ORBIT_10_Task_Complete.jpg",
+          "fallback": false,
+          "crop": null
+        },
+        {
+          "start": 30,
+          "end": 40,
+          "title": "Share a short daily update.",
+          "instructions_en": [
+            "Save a draft with your goal, achievement, learning and optional blocker. Share it with your manager when ready.",
+            "This daily update is separate from the task checklist and review. It does not close or approve a task."
+          ],
+          "instructions_th": [
+            "บันทึกร่างเป้าหมาย ผลสำเร็จ สิ่งที่เรียนรู้ และอุปสรรคถ้ามี แล้วส่งให้ผู้จัดการเมื่อพร้อม",
+            "บันทึกประจำวันแยกจากเช็กลิสต์และการตรวจงาน ไม่ได้ปิดหรืออนุมัติงาน"
+          ],
+          "source": "ORBIT_10_Daily_Update.jpg",
+          "fallback": false,
+          "crop": null
+        },
+        {
+          "start": 40,
+          "end": 50,
+          "title": "Open your department workspace.",
+          "instructions_en": [
+            "The sales workspace shows the pipeline, weighted opportunities, follow-ups and campaign work.",
+            "Relevant actions sit near the top: build a quotation, book a follow-up or reopen a saved draft."
+          ],
+          "instructions_th": [
+            "พื้นที่งานฝ่ายขายแสดงกระบวนการขาย โอกาสขายถ่วงน้ำหนัก งานติดตาม และแคมเปญ",
+            "ปุ่มที่เกี่ยวข้องอยู่ด้านบน เช่น สร้างใบเสนอราคา จองเวลาติดตาม หรือเปิดร่างที่บันทึกไว้"
+          ],
+          "source": "ORBIT_10_Sales_Department.jpg",
+          "fallback": false,
+          "crop": null
+        },
+        {
+          "start": 50,
+          "end": 60,
+          "title": "Keep the quotation as a draft.",
+          "instructions_en": [
+            "Build and save a quotation draft, then reopen it to review dates, inclusions, totals and deposit.",
+            "Download or print the file when appropriate. Saving a draft does not automatically send it to a guest."
+          ],
+          "instructions_th": [
+            "สร้างและบันทึกร่างใบเสนอราคา แล้วเปิดอีกครั้งเพื่อตรวจวัน รายการรวม ยอดเงิน และมัดจำ",
+            "ดาวน์โหลดหรือพิมพ์เมื่อเหมาะสม การบันทึกร่างไม่ได้ส่งให้แขกโดยอัตโนมัติ"
+          ],
+          "source": "ORBIT_10_Saved_Quotation.jpg",
+          "fallback": false,
+          "crop": null
+        },
+        {
+          "start": 60,
+          "end": 70,
+          "title": "Follow the next appointment.",
+          "instructions_en": [
+            "Saved follow-ups and event commitments appear in Schedule, separate from the employee shift.",
+            "Open the relevant appointment and keep its next action clear for the next conversation."
+          ],
+          "instructions_th": [
+            "นัดติดตามและงานกิจกรรมที่บันทึกไว้แสดงในตารางงาน โดยแยกจากกะของพนักงาน",
+            "เปิดนัดที่เกี่ยวข้องและกำหนดขั้นตอนถัดไปให้ชัดสำหรับการพูดคุยครั้งต่อไป"
+          ],
+          "source": "ORBIT_10_Team_Schedule.jpg",
+          "fallback": false,
+          "crop": null
+        },
+        {
+          "start": 70,
+          "end": 80,
+          "title": "Find the right colleague.",
+          "instructions_en": [
+            "My Team connects colleagues with their role purpose and current assignments.",
+            "Managers follow work within their scope. The question mark provides page-specific Read and Watch help."
+          ],
+          "instructions_th": [
+            "ทีมของฉันเชื่อมเพื่อนร่วมงานกับหน้าที่และงานปัจจุบัน",
+            "ผู้จัดการติดตามงานในขอบเขตของตนได้ ปุ่มคำถามมีคำแนะนำแบบอ่านและดูตามหน้าที่ใช้งาน"
+          ],
+          "source": "ORBIT_10_Team_My_Team.jpg",
+          "fallback": false,
+          "crop": null
+        }
+      ],
+      "narration": false,
+      "source_type": "Real screenshots with separate instructional overlays",
+      "encoding": {
+        "duration": 80.0,
+        "width": 1280,
+        "height": 720,
+        "fps": "30/1",
+        "codec": "h264",
+        "pixel_format": "yuv420p",
+        "bytes": 1156025
+      },
+      "release": "10.0"
+    },
+    "finance-10": {
+      "title": "Finance and projections",
+      "duration": 72,
+      "chapters": [
+        {
+          "start": 0,
+          "end": 12,
+          "title": "Separate actuals from the plan.",
+          "instructions_en": [
+            "Open Financial projections. The model shows the next twelve calendar months for the chosen hotel scope.",
+            "Choose conservative, base or optimistic. Each scenario uses stated assumptions, not a promise of future results."
+          ],
+          "instructions_th": [
+            "เปิดประมาณการการเงิน แบบจำลองแสดงสิบสองเดือนปฏิทินถัดไปตามขอบเขตโรงแรมที่เลือก",
+            "เลือกกรณีระมัดระวัง กรณีฐาน หรือกรณีดี แต่ละกรณีใช้สมมติฐานที่ระบุ ไม่ใช่คำรับรองผลในอนาคต"
+          ],
+          "source": "ORBIT_10_Financial_Planning.jpg",
+          "fallback": false,
+          "crop": null
+        },
+        {
+          "start": 12,
+          "end": 24,
+          "title": "Inspect and edit the drivers.",
+          "instructions_en": [
+            "Edit occupancy change, average room rate, ancillary revenue, events, payroll and cost inflation.",
+            "This input is an unsaved preview. Occupancy uses percentage points; the next screen shows the saved base case."
+          ],
+          "instructions_th": [
+            "ปรับการเปลี่ยนอัตราเข้าพัก ราคาห้องเฉลี่ย รายได้เสริม งานกิจกรรม เงินเดือน และเงินเฟ้อต้นทุน",
+            "ภาพนี้เป็นค่าที่แก้แต่ยังไม่บันทึก อัตราเข้าพักใช้จุดเปอร์เซ็นต์ หน้าถัดไปแสดงกรณีฐานที่บันทึกไว้"
+          ],
+          "source": "ORBIT_10_Finance_Assumptions.jpg",
+          "fallback": false,
+          "crop": null
+        },
+        {
+          "start": 24,
+          "end": 36,
+          "title": "Read the projected result.",
+          "instructions_en": [
+            "Compare monthly revenue, operating costs and operating result. Annual totals use the same monthly model.",
+            "Historical patterns and the saved assumptions drive the calculations. Actual records are not overwritten."
+          ],
+          "instructions_th": [
+            "เปรียบเทียบรายได้ ต้นทุนดำเนินงาน และผลดำเนินงานรายเดือน ยอดทั้งปีรวมจากแบบจำลองรายเดือนเดียวกัน",
+            "การคำนวณใช้รูปแบบจากอดีตและสมมติฐานที่บันทึก โดยไม่เขียนทับข้อมูลผลจริง"
+          ],
+          "source": "ORBIT_10_Financial_Planning.jpg",
+          "fallback": false,
+          "crop": null
+        },
+        {
+          "start": 36,
+          "end": 48,
+          "title": "Inspect thirteen weeks of cash.",
+          "instructions_en": [
+            "Open Cash flow to review planned receipts, operating payments and capital spending over thirteen weeks.",
+            "Opening cash, receivables, payables and timing are explicit planning assumptions, not an inferred live bank balance."
+          ],
+          "instructions_th": [
+            "เปิดกระแสเงินสดเพื่อตรวจแผนเงินรับ เงินจ่ายดำเนินงาน และเงินลงทุนตลอดสิบสามสัปดาห์",
+            "เงินต้นงวด ลูกหนี้ เจ้าหนี้ และเวลารับจ่ายเป็นสมมติฐานที่ระบุ ไม่ใช่ยอดธนาคารจริงที่ระบบอนุมาน"
+          ],
+          "source": "ORBIT_10_Finance_Cash.jpg",
+          "fallback": false,
+          "crop": null
+        },
+        {
+          "start": 48,
+          "end": 60,
+          "title": "Keep the budget comparison clear.",
+          "instructions_en": [
+            "Open Budgets to compare the projection with an editable draft plan.",
+            "The initial baseline is a zero-growth model. Treat it as a draft until the hotel approves its own budget assumptions."
+          ],
+          "instructions_th": [
+            "เปิดงบประมาณเพื่อเปรียบเทียบประมาณการกับร่างแผนที่แก้ไขได้",
+            "ฐานเริ่มต้นเป็นแบบจำลองที่ไม่เพิ่มการเติบโต ให้ถือเป็นร่างจนกว่าโรงแรมจะอนุมัติสมมติฐานงบประมาณ"
+          ],
+          "source": "ORBIT_10_Finance_Budget.jpg",
+          "fallback": false,
+          "crop": null
+        },
+        {
+          "start": 60,
+          "end": 72,
+          "title": "Check what the numbers mean.",
+          "instructions_en": [
+            "Operating result is revenue less operating costs. Closing cash adds receipts and subtracts payments from opening cash.",
+            "Use the methodology and checks before relying on a scenario. The demo is a planning model, not a complete audited accounting system."
+          ],
+          "instructions_th": [
+            "ผลดำเนินงานคือรายได้หักต้นทุนดำเนินงาน เงินปลายงวดคือเงินต้นงวดบวกเงินรับและหักเงินจ่าย",
+            "อ่านวิธีคำนวณและการตรวจสอบก่อนใช้กรณีวางแผน เดโมเป็นแบบจำลอง ไม่ใช่ระบบบัญชีที่ตรวจสอบครบถ้วน"
+          ],
+          "source": "ORBIT_10_Finance_Method.jpg",
+          "fallback": false,
+          "crop": null
+        }
+      ],
+      "narration": false,
+      "source_type": "Real screenshots with separate instructional overlays",
+      "encoding": {
+        "duration": 72.0,
+        "width": 1280,
+        "height": 720,
+        "fps": "30/1",
+        "codec": "h264",
+        "pixel_format": "yuv420p",
+        "bytes": 955969
+      },
+      "release": "10.0"
+    },
+    "people-10": {
+      "title": "Employees and responsibility",
+      "duration": 48,
+      "chapters": [
+        {
+          "start": 0,
+          "end": 12,
+          "title": "Find the person behind the work.",
+          "instructions_en": [
+            "Open People, then Employees. Each card shows the role, responsibility, manager and current assignment.",
+            "The directory includes every fictional employee, with hotel scope, filters and pages of twelve results."
+          ],
+          "instructions_th": [
+            "เปิดบุคลากร แล้วเลือกรายชื่อพนักงาน แต่ละบัตรแสดงตำแหน่ง หน้าที่ ผู้จัดการ และงานปัจจุบัน",
+            "มีรายชื่อพนักงานสมมติทุกคน พร้อมขอบเขตโรงแรม ตัวกรอง และผลลัพธ์หน้าละสิบสองคน"
+          ],
+          "source": "ORBIT_10_Employee_Directory.jpg",
+          "fallback": false,
+          "crop": null
+        },
+        {
+          "start": 12,
+          "end": 24,
+          "title": "Narrow the list.",
+          "instructions_en": [
+            "Search a name, role, responsibility or manager. Filter by department and work status.",
+            "This captured example shows Azure Bay sales and marketing. Clear the filter to return to the wider scope."
+          ],
+          "instructions_th": [
+            "ค้นหาชื่อ ตำแหน่ง หน้าที่ หรือผู้จัดการ แล้วกรองตามแผนกและสถานะงาน",
+            "ภาพตัวอย่างนี้เป็นฝ่ายขายและการตลาดของ Azure Bay ล้างตัวกรองเพื่อกลับไปยังขอบเขตที่กว้างขึ้น"
+          ],
+          "source": "ORBIT_10_Employee_Directory.jpg",
+          "fallback": false,
+          "crop": [
+            0.17,
+            0,
+            0.99,
+            0.52
+          ]
+        },
+        {
+          "start": 24,
+          "end": 36,
+          "title": "Read the full responsibility.",
+          "instructions_en": [
+            "Open View person for the role brief, reporting line, current assignments and operational work.",
+            "Use this context to find the right owner, review work or assign the next piece of work."
+          ],
+          "instructions_th": [
+            "เปิดดูบุคคลเพื่ออ่านหน้าที่ สายการรายงาน งานที่ได้รับ และงานปฏิบัติการ",
+            "ใช้ข้อมูลนี้เพื่อหาผู้รับผิดชอบที่เหมาะสม ตรวจงาน หรือมอบหมายงานถัดไป"
+          ],
+          "source": "ORBIT_10_Owner_Profile.jpg",
+          "fallback": false,
+          "crop": null
+        },
+        {
+          "start": 36,
+          "end": 48,
+          "title": "Follow what was achieved.",
+          "instructions_en": [
+            "Open Daily updates to read the goal, achievement, learning and blocker that an employee has shared.",
+            "Unsubmitted drafts stay with the employee. Daily updates and task approvals remain separate."
+          ],
+          "instructions_th": [
+            "เปิดบันทึกประจำวันเพื่ออ่านเป้าหมาย ผลสำเร็จ สิ่งที่เรียนรู้ และอุปสรรคที่พนักงานส่งมา",
+            "ร่างที่ยังไม่ส่งยังอยู่กับพนักงาน บันทึกประจำวันแยกจากการอนุมัติงาน"
+          ],
+          "source": "ORBIT_10_Connected_Daily_Update.jpg",
+          "fallback": false,
+          "crop": null
+        }
+      ],
+      "narration": false,
+      "source_type": "Real screenshots with separate instructional overlays",
+      "encoding": {
+        "duration": 48.0,
+        "width": 1280,
+        "height": 720,
+        "fps": "30/1",
+        "codec": "h264",
+        "pixel_format": "yuv420p",
+        "bytes": 638872
+      },
+      "release": "10.0"
+    }
+  }
+}

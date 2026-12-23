@@ -1,0 +1,96 @@
+{
+  "checkedAt": "2026-12-21",
+  "checks": [
+    {
+      "path": "/orbit-objectives-review/assets/media/orbit-original-film.mp4",
+      "bytes": 8795115,
+      "durationSeconds": 53.0,
+      "streams": [
+        {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 1920,
+          "height": 1080,
+          "pix_fmt": "yuv420p",
+          "r_frame_rate": "24/1"
+        },
+        {
+          "codec_name": "aac",
+          "codec_type": "audio",
+          "r_frame_rate": "0/0"
+        }
+      ],
+      "fullDecodeVerified": true,
+      "decodeErrors": "",
+      "fastStart": true,
+      "sha256": "5d3c4b28da87c10ae88618f0f99d2ab951adeabb70be9ad92ea11e96eb4849cc"
+    },
+    {
+      "path": "/orbit-objectives-review/assets/media/orbit-hospitality-loop.mp4",
+      "bytes": 532979,
+      "durationSeconds": 10.0,
+      "streams": [
+        {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 1280,
+          "height": 720,
+          "pix_fmt": "yuvj420p",
+          "r_frame_rate": "24/1"
+        }
+      ],
+      "fullDecodeVerified": true,
+      "decodeErrors": "",
+      "fastStart": true,
+      "sha256": "4435515a16863b964cc867514765a747dc4ab1d485a4532e48004f6550dc1578"
+    },
+    {
+      "path": "/orbit-objectives-review/videos/ORBIT_Hospitality_Overview_9.0.mp4",
+      "bytes": 7089735,
+      "durationSeconds": 72.0,
+      "streams": [
+        {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 1920,
+          "height": 1080,
+          "pix_fmt": "yuv420p",
+          "r_frame_rate": "24/1"
+        },
+        {
+          "codec_name": "aac",
+          "codec_type": "audio",
+          "r_frame_rate": "0/0"
+        }
+      ],
+      "fullDecodeVerified": true,
+      "decodeErrors": "",
+      "fastStart": true,
+      "sha256": "e53aaf211531edc338446525f62d69b668b59b5112b303e9870df5fc24da2032"
+    },
+    {
+      "path": "/orbit-objectives-review/videos/ORBIT_Hospitality_Teaser_9.0.mp4",
+      "bytes": 2885261,
+      "durationSeconds": 28.0,
+      "streams": [
+        {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 1080,
+          "height": 1920,
+          "pix_fmt": "yuv420p",
+          "r_frame_rate": "24/1"
+        },
+        {
+          "codec_name": "aac",
+          "codec_type": "audio",
+          "r_frame_rate": "0/0"
+        }
+      ],
+      "fullDecodeVerified": true,
+      "decodeErrors": "",
+      "fastStart": true,
+      "sha256": "2d8c4f1435f33cf9c8b2f8ef7a25664ff505547c05766df32160f9eed36660cf"
+    }
+  ]
+}

@@ -1,0 +1,164 @@
+{
+  "release": "10.1",
+  "availability": "All six industries coming soon. Illustrated concept guides, not available industry demos.",
+  "format": {
+    "width": 1280,
+    "height": 720,
+    "fps": 24,
+    "duration_seconds": 36,
+    "audio": "none",
+    "captions": "English"
+  },
+  "films": [
+    {
+      "slug": "restaurant",
+      "title": "Restaurants",
+      "src": "/orbit-objectives-review/assets/media/industries/restaurant-guide-101.mp4",
+      "poster": "/orbit-objectives-review/assets/media/industries/restaurant-guide-101.jpg",
+      "captions": "/orbit-objectives-review/assets/media/industries/restaurant-guide-101.en.vtt",
+      "chapters": [
+        {
+          "start": 0,
+          "title": "See the issue"
+        },
+        {
+          "start": 9,
+          "title": "Name the owner"
+        },
+        {
+          "start": 18,
+          "title": "Keep people informed"
+        },
+        {
+          "start": 27,
+          "title": "Review the result"
+        }
+      ]
+    },
+    {
+      "slug": "retail",
+      "title": "Retail",
+      "src": "/orbit-objectives-review/assets/media/industries/retail-guide-101.mp4",
+      "poster": "/orbit-objectives-review/assets/media/industries/retail-guide-101.jpg",
+      "captions": "/orbit-objectives-review/assets/media/industries/retail-guide-101.en.vtt",
+      "chapters": [
+        {
+          "start": 0,
+          "title": "See the gap"
+        },
+        {
+          "start": 9,
+          "title": "Choose the source"
+        },
+        {
+          "start": 18,
+          "title": "Follow the transfer"
+        },
+        {
+          "start": 27,
+          "title": "Review the branch"
+        }
+      ]
+    },
+    {
+      "slug": "manufacturing",
+      "title": "Manufacturing",
+      "src": "/orbit-objectives-review/assets/media/industries/manufacturing-guide-101.mp4",
+      "poster": "/orbit-objectives-review/assets/media/industries/manufacturing-guide-101.jpg",
+      "captions": "/orbit-objectives-review/assets/media/industries/manufacturing-guide-101.en.vtt",
+      "chapters": [
+        {
+          "start": 0,
+          "title": "Raise the exception"
+        },
+        {
+          "start": 9,
+          "title": "Assign the response"
+        },
+        {
+          "start": 18,
+          "title": "Record the action"
+        },
+        {
+          "start": 27,
+          "title": "Verify the outcome"
+        }
+      ]
+    },
+    {
+      "slug": "real-estate",
+      "title": "Real estate",
+      "src": "/orbit-objectives-review/assets/media/industries/real-estate-guide-101.mp4",
+      "poster": "/orbit-objectives-review/assets/media/industries/real-estate-guide-101.jpg",
+      "captions": "/orbit-objectives-review/assets/media/industries/real-estate-guide-101.en.vtt",
+      "chapters": [
+        {
+          "start": 0,
+          "title": "Locate the request"
+        },
+        {
+          "start": 9,
+          "title": "Assign the visit"
+        },
+        {
+          "start": 18,
+          "title": "Record the work"
+        },
+        {
+          "start": 27,
+          "title": "Confirm the outcome"
+        }
+      ]
+    },
+    {
+      "slug": "government",
+      "title": "Government",
+      "src": "/orbit-objectives-review/assets/media/industries/government-guide-101.mp4",
+      "poster": "/orbit-objectives-review/assets/media/industries/government-guide-101.jpg",
+      "captions": "/orbit-objectives-review/assets/media/industries/government-guide-101.en.vtt",
+      "chapters": [
+        {
+          "start": 0,
+          "title": "Record the location"
+        },
+        {
+          "start": 9,
+          "title": "Route the work"
+        },
+        {
+          "start": 18,
+          "title": "Record the visit"
+        },
+        {
+          "start": 27,
+          "title": "Review and update"
+        }
+      ]
+    },
+    {
+      "slug": "attractions",
+      "title": "Attractions & leisure",
+      "src": "/orbit-objectives-review/assets/media/industries/attractions-guide-101.mp4",
+      "poster": "/orbit-objectives-review/assets/media/industries/attractions-guide-101.jpg",
+      "captions": "/orbit-objectives-review/assets/media/industries/attractions-guide-101.en.vtt",
+      "chapters": [
+        {
+          "start": 0,
+          "title": "Locate the issue"
+        },
+        {
+          "start": 9,
+          "title": "Coordinate the response"
+        },
+        {
+          "start": 18,
+          "title": "Record the action"
+        },
+        {
+          "start": 27,
+          "title": "Review the handover"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,368 @@
+{
+  "release": "9.0",
+  "films": [
+    {
+      "file": "ORBIT_Hospitality_Overview_9.0.mp4",
+      "poster": "ORBIT_Hospitality_Overview_9.0_Poster.jpg",
+      "captions": "ORBIT_Hospitality_Overview_9.0.en.vtt",
+      "durationSeconds": 72.0,
+      "resolution": [
+        1920,
+        1080
+      ],
+      "fps": 24,
+      "codec": "H.264 / yuv420p",
+      "audioCodec": "AAC stereo",
+      "audio": {
+        "kind": "Original locally synthesized ambient score",
+        "voiceover": false,
+        "sampleRate": 48000,
+        "channels": 2,
+        "peakDbFS": -10.75,
+        "composition": "Slow pad chords and sparse original upper-note pattern. Created by build_sales_films.py; no external music sample."
+      },
+      "purpose": "Buyer overview and explainer",
+      "captionBehavior": "English explanation is burned in. Optional English VTT should start off to avoid duplicate text.",
+      "sourceRelease": "ORBIT Hospitality 9.0",
+      "scenes": [
+        {
+          "start": 0,
+          "end": 6.5,
+          "key": "promise",
+          "title": "A clearer operation",
+          "caption": "ORBIT Hospitality. A clearer view for owners. Focused work for hotel teams.",
+          "sources": [
+            {
+              "path": "project/models/posters/azure.jpg",
+              "crop": null
+            }
+          ]
+        },
+        {
+          "start": 6.0,
+          "end": 15.0,
+          "key": "owner",
+          "title": "Owner clarity",
+          "caption": "See what needs attention. Revenue, operating result, occupancy and decisions, in one owner view.",
+          "sources": [
+            {
+              "path": "work-tools/owner-1440-nav-Overview.png",
+              "crop": null
+            }
+          ]
+        },
+        {
+          "start": 14.5,
+          "end": 21.5,
+          "key": "properties",
+          "title": "Property context",
+          "caption": "Every hotel has its own context. Compare the portfolio, open a property, and follow its operating detail.",
+          "sources": [
+            {
+              "path": "project/models/posters/city.jpg",
+              "crop": null
+            },
+            {
+              "path": "project/models/posters/azure.jpg",
+              "crop": null
+            },
+            {
+              "path": "project/models/posters/grand.jpg",
+              "crop": null
+            }
+          ]
+        },
+        {
+          "start": 21.0,
+          "end": 29.0,
+          "key": "today",
+          "title": "Focused teams",
+          "caption": "Make the next step obvious. Today shows the priority, the checklist and the reviewer.",
+          "sources": [
+            {
+              "path": "project/media/help/staff-today.jpg",
+              "crop": [
+                248,
+                95,
+                1260,
+                652
+              ]
+            },
+            {
+              "path": "work-tools/sales-render/source-stills/staff-today-8.png",
+              "crop": [
+                174,
+                24,
+                1093,
+                633
+              ]
+            }
+          ]
+        },
+        {
+          "start": 28.5,
+          "end": 36.5,
+          "key": "sales",
+          "title": "The sales desk",
+          "caption": "Sales gets the whole desk. Opportunities, follow-ups, enquiries, and the tools to prepare the next move. Quotation drafts remain unsent.",
+          "sources": [
+            {
+              "path": "project/media/help/staff-department-commercial.jpg",
+              "crop": [
+                249,
+                125,
+                1260,
+                652
+              ]
+            },
+            {
+              "path": "work-tools/sales-render/source-stills/staff-department-commercial-14.png",
+              "crop": [
+                280,
+                94,
+                1234,
+                620
+              ]
+            }
+          ]
+        },
+        {
+          "start": 36.0,
+          "end": 43.0,
+          "key": "departments",
+          "title": "Role-specific context",
+          "caption": "Every role gets the right context. Department data and work tools stay together. Reference photography illustrates the departments.",
+          "sources": [
+            {
+              "path": "project/media/v9-departments/finance.jpg",
+              "crop": null
+            },
+            {
+              "path": "project/media/v9-departments/people.jpg",
+              "crop": null
+            },
+            {
+              "path": "project/media/v9-departments/purchasing.jpg",
+              "crop": null
+            }
+          ]
+        },
+        {
+          "start": 42.5,
+          "end": 50.5,
+          "key": "cases",
+          "title": "Connected handovers",
+          "caption": "One case. The right people. See who is next, what evidence is needed, and what the handover needs.",
+          "sources": [
+            {
+              "path": "work-tools/sales-render/source-stills/staff-cases-8.png",
+              "crop": [
+                278,
+                118,
+                1234,
+                642
+              ]
+            }
+          ]
+        },
+        {
+          "start": 50.0,
+          "end": 58.0,
+          "key": "guidance",
+          "title": "Read or watch",
+          "caption": "Help is already here. Read the steps. Watch the page. Carry on with confidence. 71 short page guides are included.",
+          "sources": [
+            {
+              "path": "work-tools/help-watch-desktop.png",
+              "crop": [
+                253,
+                25,
+                1174,
+                977
+              ]
+            }
+          ]
+        },
+        {
+          "start": 57.5,
+          "end": 65.5,
+          "key": "rollout",
+          "title": "A staged rollout",
+          "caption": "Start with one property. Build around your operation. Scope a pilot, validate the work, then configure your connections. External integrations require configuration.",
+          "sources": []
+        },
+        {
+          "start": 65.0,
+          "end": 72.0,
+          "key": "explore",
+          "title": "Explore the demos",
+          "caption": "Explore both sides of ORBIT. Open the owner and staff demos, then plan a pilot for your hotel. Fictional demo data. External integrations require configuration.",
+          "sources": [
+            {
+              "path": "work-tools/owner-1440-nav-Overview.png",
+              "crop": [
+                280,
+                100,
+                1430,
+                910
+              ]
+            },
+            {
+              "path": "project/media/help/staff-today.jpg",
+              "crop": [
+                249,
+                95,
+                1260,
+                652
+              ]
+            }
+          ]
+        }
+      ],
+      "bytes": 7089735,
+      "verifiedDurationSeconds": 72.0,
+      "fullDecodeVerified": true,
+      "fastStart": true
+    },
+    {
+      "file": "ORBIT_Hospitality_Teaser_9.0.mp4",
+      "poster": "ORBIT_Hospitality_Teaser_9.0_Poster.jpg",
+      "captions": "ORBIT_Hospitality_Teaser_9.0.en.vtt",
+      "durationSeconds": 28.0,
+      "resolution": [
+        1080,
+        1920
+      ],
+      "fps": 24,
+      "codec": "H.264 / yuv420p",
+      "audioCodec": "AAC stereo",
+      "audio": {
+        "kind": "Original locally synthesized ambient score",
+        "voiceover": false,
+        "sampleRate": 48000,
+        "channels": 2,
+        "peakDbFS": -10.75,
+        "composition": "Slow pad chords and sparse original upper-note pattern. Created by build_sales_films.py; no external music sample."
+      },
+      "purpose": "Vertical promotional teaser",
+      "captionBehavior": "English explanation is burned in. Optional English VTT should start off to avoid duplicate text.",
+      "sourceRelease": "ORBIT Hospitality 9.0",
+      "scenes": [
+        {
+          "start": 0,
+          "end": 5,
+          "key": "promise",
+          "title": "ORBIT Hospitality",
+          "caption": "Your hotel. Clearly in view. A clear view. A focused team.",
+          "sources": [
+            {
+              "path": "project/models/posters/azure.jpg",
+              "crop": null
+            }
+          ]
+        },
+        {
+          "start": 4.6,
+          "end": 9.6,
+          "key": "owner",
+          "title": "Owner clarity",
+          "caption": "A clear view for the owner. Results. People. Decisions.",
+          "sources": [
+            {
+              "path": "work-tools/owner-final-390-overview.png",
+              "crop": null
+            }
+          ]
+        },
+        {
+          "start": 9.2,
+          "end": 14.2,
+          "key": "today",
+          "title": "Focused teams",
+          "caption": "Make the next step obvious. Each team starts with its own work.",
+          "sources": [
+            {
+              "path": "project/media/help/staff-today.jpg",
+              "crop": [
+                249,
+                95,
+                1260,
+                652
+              ]
+            },
+            {
+              "path": "work-tools/sales-render/source-stills/staff-today-8.png",
+              "crop": [
+                174,
+                24,
+                1093,
+                633
+              ]
+            }
+          ]
+        },
+        {
+          "start": 13.8,
+          "end": 18.8,
+          "key": "case",
+          "title": "Connected work",
+          "caption": "Keep the handover connected. One case, the next responsible person, and the evidence.",
+          "sources": [
+            {
+              "path": "work-tools/sales-render/source-stills/staff-cases-8.png",
+              "crop": [
+                279,
+                120,
+                862,
+                642
+              ]
+            }
+          ]
+        },
+        {
+          "start": 18.4,
+          "end": 23.4,
+          "key": "help",
+          "title": "Read or watch",
+          "caption": "Help, right where you need it. Read or watch a page guide.",
+          "sources": [
+            {
+              "path": "work-tools/help-watch-mobile.png",
+              "crop": null
+            }
+          ]
+        },
+        {
+          "start": 23.0,
+          "end": 28.0,
+          "key": "explore",
+          "title": "Explore ORBIT",
+          "caption": "Meet ORBIT. Owner clarity. Focused teams. Connected work. Explore both demos. Fictional demo data; external integrations require configuration.",
+          "sources": [
+            {
+              "path": "project/models/posters/city.jpg",
+              "crop": null
+            },
+            {
+              "path": "project/models/posters/grand.jpg",
+              "crop": null
+            }
+          ]
+        }
+      ],
+      "bytes": 2885261,
+      "verifiedDurationSeconds": 28.0,
+      "fullDecodeVerified": true,
+      "fastStart": true
+    }
+  ],
+  "sourcePathNotes": "Scene source paths are build-time workspace provenance, not runtime dependencies. The exported films, posters and VTT files are self-contained.",
+  "truthfulPresentation": {
+    "demoData": "fictional",
+    "voiceover": false,
+    "externalIntegrations": "require configuration",
+    "legacyFilmUsed": false,
+    "liveAIClaim": false,
+    "pricingROIOrTestimonialClaims": false
+  }
+}

@@ -1,0 +1,325 @@
+{
+  "schemaVersion": 1,
+  "updated": "2026-12-21",
+  "originalFilm": {
+    "src": "/orbit-objectives-review/assets/media/orbit-original-film.mp4",
+    "title": "Original Hospitality product film",
+    "mimeType": "video/mp4",
+    "durationSeconds": 53.0,
+    "width": 1920,
+    "height": 1080,
+    "fps": 24,
+    "bytes": 8795115,
+    "sourceVersion": "5.0",
+    "kind": "user-supplied product film",
+    "poster": "/orbit-objectives-review/assets/media/orbit-original-film-poster.jpg",
+    "hasAudio": true,
+    "captions": [],
+    "codec": "h264",
+    "pixelFormat": "yuv420p",
+    "fastStart": true,
+    "fullDecodeVerified": true,
+    "sourceUrl": "https://jumpshare.com/share/QuTGnPQD2GGi6dTpbtu8",
+    "sourceFilename": "ORBIT_Hospitality_5.0_Product_Film.mp4",
+    "contentUnmodified": true,
+    "audioNote": "Audio track present; soundtrack not audited by the reviewing model. No transcript was available or invented.",
+    "versionNote": "Original 5.0 product film. Interface screenshots predate the current 9.0 demos.",
+    "chapters": [
+      {
+        "startSeconds": 0,
+        "title": "Your hotel in one view"
+      },
+      {
+        "startSeconds": 5,
+        "title": "The property portfolio"
+      },
+      {
+        "startSeconds": 10,
+        "title": "Owner performance"
+      },
+      {
+        "startSeconds": 15,
+        "title": "The team workspace"
+      },
+      {
+        "startSeconds": 20,
+        "title": "Connected booking handovers"
+      },
+      {
+        "startSeconds": 21,
+        "title": "Quality and review"
+      },
+      {
+        "startSeconds": 25,
+        "title": "Incident response example"
+      },
+      {
+        "startSeconds": 30,
+        "title": "Sales and marketing"
+      },
+      {
+        "startSeconds": 35,
+        "title": "Guest experience and food"
+      },
+      {
+        "startSeconds": 40,
+        "title": "Costs and utilities"
+      },
+      {
+        "startSeconds": 43,
+        "title": "Ask ORBIT"
+      },
+      {
+        "startSeconds": 47,
+        "title": "The right view for every role"
+      }
+    ],
+    "chapterNote": "Representative chapter jump points based on visual review. No audio transcription."
+  },
+  "hospitalityLoop": {
+    "src": "/orbit-objectives-review/assets/media/orbit-hospitality-loop.mp4",
+    "title": "Hospitality model preview",
+    "mimeType": "video/mp4",
+    "durationSeconds": 10.0,
+    "width": 1280,
+    "height": 720,
+    "fps": 24,
+    "bytes": 532979,
+    "sourceVersion": "5.0 excerpt",
+    "kind": "silent decorative loop",
+    "poster": "/orbit-objectives-review/assets/media/orbit-hospitality-loop-poster.jpg",
+    "hasAudio": false,
+    "captions": [],
+    "codec": "h264",
+    "pixelFormat": "yuvj420p",
+    "fastStart": true,
+    "fullDecodeVerified": true,
+    "source": "/orbit-objectives-review/assets/media/orbit-original-film.mp4",
+    "sourceRangesSeconds": [
+      [
+        1.0,
+        3.0
+      ],
+      [
+        4.2,
+        7.0
+      ]
+    ],
+    "processing": "Slowed source excerpts; 0.8-second cross-dissolve between scenes; 0.8-second closing dissolve to the first frame; 720p H.264 yuv420p, 24fps, fast start; all audio removed.",
+    "recommendedUiLabel": "From the original Hospitality film \u00b7 v5.0",
+    "playbackRequirements": [
+      "muted",
+      "playsinline",
+      "loop",
+      "explicit pause control",
+      "pause offscreen",
+      "poster fallback",
+      "respect prefers-reduced-motion"
+    ],
+    "noCaptionTrackReason": "Silent decorative excerpt; source on-screen text is retained. No speech or captions invented."
+  },
+  "currentOverview": {
+    "src": "/orbit-objectives-review/videos/ORBIT_Hospitality_Overview_9.0.mp4",
+    "title": "The current Hospitality overview",
+    "mimeType": "video/mp4",
+    "durationSeconds": 72.0,
+    "width": 1920,
+    "height": 1080,
+    "fps": 24,
+    "bytes": 7089735,
+    "sourceVersion": "9.0",
+    "kind": "landscape product overview",
+    "poster": "/orbit-objectives-review/videos/ORBIT_Hospitality_Overview_9.0_Poster.jpg",
+    "hasAudio": true,
+    "captions": [
+      {
+        "src": "/orbit-objectives-review/videos/ORBIT_Hospitality_Overview_9.0.en.vtt",
+        "srclang": "en",
+        "label": "English explanations",
+        "kind": "captions",
+        "default": false,
+        "provenance": "Existing 9.0 WebVTT, preserved unchanged. Describes the visible story; not a speech transcript."
+      }
+    ],
+    "codec": "h264",
+    "pixelFormat": "yuv420p",
+    "fastStart": true,
+    "fullDecodeVerified": true,
+    "sourceInventory": "/orbit-objectives-review/videos/media-inventory.json",
+    "credits": "/orbit-objectives-review/videos/CREDITS.md",
+    "audioNote": "Existing inventory describes an original synthesized ambient score without voiceover; this review did not listen to it.",
+    "onScreenExplanations": true,
+    "chapters": [
+      {
+        "startSeconds": 0,
+        "endSeconds": 6.5,
+        "title": "A clearer operation",
+        "description": "ORBIT Hospitality. A clearer view for owners. Focused work for hotel teams."
+      },
+      {
+        "startSeconds": 6.0,
+        "endSeconds": 15.0,
+        "title": "Owner clarity",
+        "description": "See what needs attention. Revenue, operating result, occupancy and decisions, in one owner view."
+      },
+      {
+        "startSeconds": 14.5,
+        "endSeconds": 21.5,
+        "title": "Property context",
+        "description": "Every hotel has its own context. Compare the portfolio, open a property, and follow its operating detail."
+      },
+      {
+        "startSeconds": 21.0,
+        "endSeconds": 29.0,
+        "title": "Focused teams",
+        "description": "Make the next step obvious. Today shows the priority, the checklist and the reviewer."
+      },
+      {
+        "startSeconds": 28.5,
+        "endSeconds": 36.5,
+        "title": "The sales desk",
+        "description": "Sales gets the whole desk. Opportunities, follow-ups, enquiries, and the tools to prepare the next move. Quotation drafts remain unsent."
+      },
+      {
+        "startSeconds": 36.0,
+        "endSeconds": 43.0,
+        "title": "Role-specific context",
+        "description": "Every role gets the right context. Department data and work tools stay together. Reference photography illustrates the departments."
+      },
+      {
+        "startSeconds": 42.5,
+        "endSeconds": 50.5,
+        "title": "Connected handovers",
+        "description": "One case. The right people. See who is next, what evidence is needed, and what the handover needs."
+      },
+      {
+        "startSeconds": 50.0,
+        "endSeconds": 58.0,
+        "title": "Read or watch",
+        "description": "Help is already here. Read the steps. Watch the page. Carry on with confidence. 71 short page guides are included."
+      },
+      {
+        "startSeconds": 57.5,
+        "endSeconds": 65.5,
+        "title": "A staged rollout",
+        "description": "Start with one property. Build around your operation. Scope a pilot, validate the work, then configure your connections. External integrations require configuration."
+      },
+      {
+        "startSeconds": 65.0,
+        "endSeconds": 72.0,
+        "title": "Explore the demos",
+        "description": "Explore both sides of ORBIT. Open the owner and staff demos, then plan a pilot for your hotel. Fictional demo data. External integrations require configuration."
+      }
+    ]
+  },
+  "currentTeaser": {
+    "src": "/orbit-objectives-review/videos/ORBIT_Hospitality_Teaser_9.0.mp4",
+    "title": "ORBIT in 28 seconds",
+    "mimeType": "video/mp4",
+    "durationSeconds": 28.0,
+    "width": 1080,
+    "height": 1920,
+    "fps": 24,
+    "bytes": 2885261,
+    "sourceVersion": "9.0",
+    "kind": "vertical teaser",
+    "poster": "/orbit-objectives-review/videos/ORBIT_Hospitality_Teaser_9.0_Poster.jpg",
+    "hasAudio": true,
+    "captions": [
+      {
+        "src": "/orbit-objectives-review/videos/ORBIT_Hospitality_Teaser_9.0.en.vtt",
+        "srclang": "en",
+        "label": "English explanations",
+        "kind": "captions",
+        "default": false,
+        "provenance": "Existing 9.0 WebVTT, preserved unchanged. Describes the visible story; not a speech transcript."
+      }
+    ],
+    "codec": "h264",
+    "pixelFormat": "yuv420p",
+    "fastStart": true,
+    "fullDecodeVerified": true,
+    "sourceInventory": "/orbit-objectives-review/videos/media-inventory.json",
+    "credits": "/orbit-objectives-review/videos/CREDITS.md",
+    "audioNote": "Existing inventory describes an original synthesized ambient score without voiceover; this review did not listen to it.",
+    "onScreenExplanations": true,
+    "chapters": [
+      {
+        "startSeconds": 0,
+        "endSeconds": 5,
+        "title": "ORBIT Hospitality",
+        "description": "Your hotel. Clearly in view. A clear view. A focused team."
+      },
+      {
+        "startSeconds": 4.6,
+        "endSeconds": 9.6,
+        "title": "Owner clarity",
+        "description": "A clear view for the owner. Results. People. Decisions."
+      },
+      {
+        "startSeconds": 9.2,
+        "endSeconds": 14.2,
+        "title": "Focused teams",
+        "description": "Make the next step obvious. Each team starts with its own work."
+      },
+      {
+        "startSeconds": 13.8,
+        "endSeconds": 18.8,
+        "title": "Connected work",
+        "description": "Keep the handover connected. One case, the next responsible person, and the evidence."
+      },
+      {
+        "startSeconds": 18.4,
+        "endSeconds": 23.4,
+        "title": "Read or watch",
+        "description": "Help, right where you need it. Read or watch a page guide."
+      },
+      {
+        "startSeconds": 23.0,
+        "endSeconds": 28.0,
+        "title": "Explore ORBIT",
+        "description": "Meet ORBIT. Owner clarity. Focused teams. Connected work. Explore both demos. Fictional demo data; external integrations require configuration."
+      }
+    ]
+  },
+  "posters": {
+    "original": {
+      "src": "/orbit-objectives-review/assets/media/orbit-original-film-poster.jpg",
+      "width": 1280,
+      "height": 720,
+      "mimeType": "image/jpeg"
+    },
+    "owner": {
+      "src": "/orbit-objectives-review/assets/media/orbit-original-owner-poster.jpg",
+      "width": 1280,
+      "height": 720,
+      "mimeType": "image/jpeg"
+    },
+    "incident": {
+      "src": "/orbit-objectives-review/assets/media/orbit-original-incident-poster.jpg",
+      "width": 1280,
+      "height": 720,
+      "mimeType": "image/jpeg"
+    },
+    "roles": {
+      "src": "/orbit-objectives-review/assets/media/orbit-original-roles-poster.jpg",
+      "width": 1280,
+      "height": 720,
+      "mimeType": "image/jpeg"
+    },
+    "loop": {
+      "src": "/orbit-objectives-review/assets/media/orbit-hospitality-loop-poster.jpg",
+      "width": 1280,
+      "height": 720,
+      "mimeType": "image/jpeg"
+    }
+  },
+  "qa": "/orbit-objectives-review/assets/media/media-qa.json",
+  "notes": [
+    "All source films use fictional demonstration records.",
+    "Original incident footage retains its AI-generated training clip / not live detection labels.",
+    "Original Ask ORBIT footage identifies a record-based demo.",
+    "Current 9.0 assets are referenced in place rather than duplicated.",
+    "The video files have been completely decoded without errors. Native browser playback should still be verified with the final page controls."
+  ]
+}

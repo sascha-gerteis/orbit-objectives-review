@@ -1,0 +1,26 @@
+[
+  {
+    "file": "assets/owner-overview.png",
+    "source": "work-tools/owner-1440-nav-Overview.png",
+    "treatment": "Unchanged source bytes; layout may crop the visible frame.",
+    "content": "Fictional v9 demo UI or labelled reference photography."
+  },
+  {
+    "file": "assets/team-today-guide.jpg",
+    "source": "project/media/help/staff-today.jpg",
+    "treatment": "Unchanged source bytes; layout may crop the visible frame.",
+    "content": "Fictional v9 demo UI or labelled reference photography."
+  },
+  {
+    "file": "assets/sales-desk-guide.jpg",
+    "source": "project/media/help/staff-department-commercial.jpg",
+    "treatment": "Unchanged source bytes; layout may crop the visible frame.",
+    "content": "Fictional v9 demo UI or labelled reference photography."
+  },
+  {
+    "file": "assets/owner-help.png",
+    "source": "work-tools/help-desktop.png",
+    "treatment": "Unchanged source bytes; layout may crop the visible frame.",
+    "content": "Fictional v9 demo UI or labelled reference photography."
+  }
+]

@@ -1,0 +1,42 @@
+/* Source inspection stays scoped to the report or financial period selected. */
+.r14-report-metric{display:block;width:100%;text-align:left;color:inherit;font:inherit;cursor:pointer}
+.r14-report-metric .stat-label,.r14-report-metric .stat-value,.r14-report-metric .stat-sub{display:block}
+.r14-report-metric .stat-label{display:flex}
+.r14-report-metric:hover{border-color:#66927b;background:#f7faf7}
+.r14-source-link{display:flex;align-items:center;gap:6px;margin-top:12px;color:#246043;font-size:11px;font-weight:650}
+.r14-source-link svg{width:14px;height:14px}
+.r14-report-basis{margin:24px 0;padding:20px;border:1px solid #d0ddd3;background:#f5f8f4;border-radius:10px;color:#264d38}
+.r14-report-basis h2,.r14-reconcile h2{font-size:17px;margin:0 0 14px;line-height:1.4}
+.r14-report-basis dl{display:grid;grid-template-columns:1fr 1fr;gap:14px 24px;margin:0}
+.r14-report-basis dt{font-size:11px;font-weight:650;color:#586a5c;margin-bottom:5px}
+.r14-report-basis dd{margin:0;font-size:13px;line-height:1.5;color:#244634}
+.r14-report-basis p,.r14-reconcile p,.r14-source-note{font-size:12px;line-height:1.7;color:#536658;margin:15px 0 0}
+.r14-source-actions{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:16px}
+.r14-report-sources>header{display:flex;justify-content:space-between;align-items:flex-start;gap:20px;margin-bottom:20px}
+.r14-report-sources h1{font-size:clamp(24px,3vw,34px);line-height:1.25;color:#173f2d;margin:8px 0}
+.r14-report-sources>header p{color:#526758;font-size:13px;line-height:1.6;margin:0}
+.r14-report-sources>header .r14-source-actions{margin-top:4px;justify-content:flex-end}
+.r14-reconcile{padding:20px;background:#fff;border:1px solid #d4dfd5;border-radius:10px;margin:18px 0}
+.r14-reconcile>p:first-of-type{margin:0 0 12px}
+.r14-reconcile table{min-width:480px}
+.r14-reconcile td,.r14-reconcile th{font-size:12px;padding:12px 14px;text-align:left}
+.r14-reconcile .r14-source-difference{color:#933c24;background:#fff0e6;font-weight:750}
+.r14-formula{display:flex;flex-direction:column;gap:5px;border-top:1px solid #e0e7df;padding-top:16px;margin-top:16px;font-size:12px;line-height:1.5;color:#526957}
+.r14-formula strong{font-size:16px;color:#244f37}
+.r14-source-filters{display:flex;gap:16px;align-items:flex-end;flex-wrap:wrap;margin:24px 0 18px}
+.r14-source-filters label{display:flex;flex-direction:column;flex:1;gap:7px;min-width:210px;font-size:12px;font-weight:650;color:#385742}
+.r14-source-filters label:first-child{flex:1.2}
+.r14-source-filters input,.r14-source-filters select{min-height:44px;width:100%;box-sizing:border-box;padding:10px 12px;border:1px solid #b0c0b4;border-radius:8px;background:#fff;color:#233e2e;font:inherit;font-weight:400;font-size:14px}
+.r14-source-filters>p{font-size:13px;font-weight:650;color:#274c35;margin:0;min-height:44px;line-height:1.6}
+.r14-source-filters>p small{display:block;font-size:11px;font-weight:400;color:#556d5c}
+.r14-report-sources>.table-wrap,.r14-reconcile>.table-wrap{overflow:auto;border:1px solid #d6dfd6;border-radius:8px;background:#fff}
+.r14-report-sources>.table-wrap table{min-width:690px}
+.r14-report-sources .table-wrap th{white-space:normal}
+.r14-report-work-link{border:0;padding:5px 0;text-align:left;background:transparent;color:#20563a;font:inherit;line-height:1.5}
+.r14-report-work-link strong{display:block;font-size:13px}
+.r14-report-work-link span{display:block;font-size:10px;color:#5b6b5e;margin-top:4px;overflow-wrap:anywhere}
+.r14-source-empty{padding:28px 20px;border:1px dashed #c6d3c8;border-radius:8px;font-size:13px;line-height:1.7;color:#526b58}
+.r14-source-error{padding:14px;color:#842e22;background:#fff0e8;border:1px solid #dfb8a7;border-radius:8px;line-height:1.6}
+.r14-report-metric:focus-visible,.r14-report-work-link:focus-visible,.r14-report-sources button:focus-visible,.r14-report-sources input:focus-visible,.r14-report-sources select:focus-visible{outline:3px solid #286e4e;outline-offset:3px;scroll-margin-block:100px}
+@media(max-width:760px){.r14-report-sources>header{display:block}.r14-report-sources>header .r14-source-actions{justify-content:flex-start;margin-top:16px}.r14-report-basis dl{grid-template-columns:1fr}.r14-report-basis,.r14-reconcile{padding:16px}.r14-source-actions .btn{min-height:44px;white-space:normal;line-height:1.45}.r14-source-filters{display:block}.r14-source-filters label{margin-bottom:14px;min-width:0}.r14-source-filters>p{margin:10px 0}.r14-report-sources .period-bar{flex-wrap:wrap}.r14-report-sources .period-bar label{min-width:0;max-width:100%}}
+@media print{.r14-report-metric{border-color:#ccd5cc;break-inside:avoid}.r14-source-link{display:none}.r14-report-basis{background:#fff;break-inside:avoid}}

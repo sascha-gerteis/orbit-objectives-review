@@ -1,0 +1,227 @@
+{
+  "sales": {
+    "file": "media/v9-departments/sales.jpg",
+    "alt": "Business partners shaking hands during an agreement — reference photograph",
+    "reference": true,
+    "creator": "Ambre Estève",
+    "source": "https://unsplash.com/photos/business-partners-shake-hands-making-a-deal-6-iunIrJtbQ",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "download": "https://images.unsplash.com/photo-1752159684779-0639174cdfac?fm=jpg&fit=max&w=1400&q=85",
+    "dimensions": [
+      1400,
+      933
+    ],
+    "objectPosition": "50% 50%"
+  },
+  "finance": {
+    "file": "media/v9-departments/finance.jpg",
+    "alt": "Calculator and notebook for budgeting — reference photograph",
+    "reference": true,
+    "creator": "Cht Gsml",
+    "source": "https://unsplash.com/photos/calculator-and-notepad-with-pencil-on-white-surface-8IXVKMfCGOo",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "download": "https://images.unsplash.com/photo-1762319007311-31597c44aad8?fm=jpg&fit=max&w=1400&q=85",
+    "dimensions": [
+      1400,
+      933
+    ],
+    "objectPosition": "50% 50%"
+  },
+  "marketing": {
+    "file": "media/v9-departments/marketing.jpg",
+    "alt": "Marketing colleagues planning a weekly content calendar — reference photograph",
+    "reference": true,
+    "creator": "Walls.io",
+    "source": "https://unsplash.com/photos/two-women-standing-in-front-of-a-whiteboard-with-sticky-notes-on-it--Cxk2UuqFbk",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "download": "https://images.unsplash.com/photo-1676276375914-cc102df16fa9?fm=jpg&fit=max&w=1400&q=85",
+    "dimensions": [
+      1400,
+      933
+    ],
+    "objectPosition": "50% 50%"
+  },
+  "people": {
+    "file": "media/v9-departments/people.jpg",
+    "alt": "A professional interview and employee conversation — reference photograph",
+    "reference": true,
+    "creator": "Mina Rad",
+    "source": "https://unsplash.com/photos/a-man-sitting-at-a-desk-talking-to-a-woman-FAWfiEh096E",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "download": "https://images.unsplash.com/photo-1686771416317-b964cc4e0002?fm=jpg&fit=max&w=1400&q=85",
+    "dimensions": [
+      1400,
+      1066
+    ],
+    "objectPosition": "50% 50%"
+  },
+  "management": {
+    "file": "media/v9-departments/management.jpg",
+    "alt": "Leadership colleagues reviewing plans in a meeting — reference photograph",
+    "reference": true,
+    "creator": "Beatriz Cattel",
+    "source": "https://unsplash.com/photos/business-meeting-with-people-around-a-conference-table-3tCLyPBSQ5k",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "download": "https://images.unsplash.com/photo-1769740333462-9a63bfa914bc?fm=jpg&fit=max&w=1400&q=85",
+    "dimensions": [
+      1400,
+      933
+    ],
+    "objectPosition": "50% 50%"
+  },
+  "purchasing": {
+    "file": "media/v9-departments/purchasing.jpg",
+    "alt": "Organized warehouse aisles and stocked shelves — reference photograph",
+    "reference": true,
+    "creator": "Jacques Dillies",
+    "source": "https://unsplash.com/photos/warehouse-shelving-with-cardboard-boxes-jcav1COVvOc",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "download": "https://images.unsplash.com/photo-1627309366653-2dedc084cdf1?fm=jpg&fit=max&w=1400&q=85",
+    "dimensions": [
+      1400,
+      487
+    ],
+    "objectPosition": "50% 50%"
+  },
+  "it": {
+    "file": "media/v9-departments/it.jpg",
+    "alt": "Network servers and equipment racks — reference photograph",
+    "reference": true,
+    "creator": "imgix",
+    "source": "https://unsplash.com/photos/black-imgix-server-system-pgdaAwf6IJg",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "download": "https://images.unsplash.com/photo-1506399309177-3b43e99fead2?fm=jpg&fit=max&w=1400&q=85",
+    "dimensions": [
+      1400,
+      936
+    ],
+    "objectPosition": "50% 50%"
+  },
+  "security": {
+    "file": "media/v9-departments/security.jpg",
+    "alt": "A mounted security camera — reference photograph",
+    "reference": true,
+    "creator": "Pawel Czerwinski",
+    "source": "https://unsplash.com/photos/white-security-camera-on-post-zBTYRFCeaS0",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "download": "https://images.unsplash.com/photo-1528312635006-8ea0bc49ec63?fm=jpg&fit=max&w=1400&q=85",
+    "dimensions": [
+      1400,
+      903
+    ],
+    "objectPosition": "50% 50%"
+  },
+  "energy": {
+    "file": "media/v9-departments/energy.jpg",
+    "alt": "Solar panels as an energy-efficiency reference — reference photograph",
+    "reference": true,
+    "creator": "Siwawut Phoophinyo",
+    "source": "https://unsplash.com/photos/a-close-up-of-a-solar-panel-on-a-roof-WaBxSpgwryo",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "download": "https://images.unsplash.com/photo-1719848574124-2f66fa842fd6?fm=jpg&fit=max&w=1400&q=85",
+    "dimensions": [
+      1400,
+      933
+    ],
+    "objectPosition": "50% 50%"
+  },
+  "commercial": {
+    "file": "media/v9-departments/commercial.jpg",
+    "alt": "Business partners shaking hands during an agreement — reference photograph",
+    "reference": true,
+    "creator": "Ambre Estève",
+    "source": "https://unsplash.com/photos/business-partners-shake-hands-making-a-deal-6-iunIrJtbQ",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "download": "https://images.unsplash.com/photo-1752159684779-0639174cdfac?fm=jpg&fit=max&w=1400&q=85",
+    "dimensions": [
+      1400,
+      933
+    ],
+    "objectPosition": "50% 50%"
+  },
+  "rooms": {
+    "file": "media/v9-departments/rooms.jpg",
+    "alt": "A prepared twin guest room — reference photograph",
+    "reference": true,
+    "creator": "HIex.osaka",
+    "source": "https://commons.wikimedia.org/wiki/File:2_Single_Beds_Standard_City_View.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "originalLocalFile": "media/twin-room.jpg",
+    "dimensions": [
+      1280,
+      853
+    ],
+    "objectPosition": "50% 50%"
+  },
+  "housekeeping": {
+    "file": "media/v9-departments/housekeeping.jpg",
+    "alt": "Folded towels and hotel linen — reference photograph",
+    "reference": true,
+    "creator": "HanSangYoon",
+    "source": "https://commons.wikimedia.org/wiki/File:HSY-_Folded_Towels.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "originalLocalFile": "media/folded-towels.jpg",
+    "dimensions": [
+      1280,
+      720
+    ],
+    "objectPosition": "50% 50%"
+  },
+  "engineering": {
+    "file": "media/v9-departments/engineering.jpg",
+    "alt": "Air-handling equipment in a building plant room — reference photograph",
+    "reference": true,
+    "creator": "Kgbo",
+    "source": "https://commons.wikimedia.org/wiki/File:Air_handling_units_in_large_commercial_building,_Brisbane.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "originalLocalFile": "media/air-handling-unit.jpg",
+    "dimensions": [
+      1280,
+      960
+    ],
+    "objectPosition": "50% 50%"
+  },
+  "food": {
+    "file": "media/v9-departments/food.jpg",
+    "alt": "A prepared breakfast buffet — reference photograph",
+    "reference": true,
+    "creator": "Im ak 99",
+    "source": "https://commons.wikimedia.org/wiki/File:Morning_buffet.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "originalLocalFile": "media/breakfast-buffet.jpg",
+    "dimensions": [
+      1280,
+      831
+    ],
+    "objectPosition": "50% 50%"
+  },
+  "guest": {
+    "file": "media/v9-departments/guest.jpg",
+    "alt": "A resort pool and guest recreation area — reference photograph",
+    "reference": true,
+    "creator": "Slyronit",
+    "source": "https://commons.wikimedia.org/wiki/File:Swimming_Pool_of_Dinso_Resort_%26_Villas,_Ko_Chang.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "originalLocalFile": "media/resort-pool-context.jpg",
+    "dimensions": [
+      1280,
+      960
+    ],
+    "objectPosition": "50% 50%"
+  }
+}

@@ -1,0 +1,32 @@
+/* ORBIT 10.1 public presentation: clarity, contextual imagery and quiet motion. */
+:root{--paper:#f7faf9;--line:#d8e4df;--muted:#526d62}
+.site-header{background:#f9fcfbf2}.nav-links{gap:22px}.headline-accent{color:var(--lime)}
+.hero-copy .lead{max-width:510px}.hero-copy .small-note{max-width:495px;color:#d2e4d9}
+.hero-model-label{font-size:13px;letter-spacing:.05em}.hero-model{background:#edf2ef}
+.industry-card .industry-image{height:250px}.concept-industry-card .industry-image{background:var(--industry-accent,#dce9df)}
+.concept-industry-card .industry-image img{width:100%;height:100%;object-fit:contain;transform:none;transition:transform .5s cubic-bezier(.22,1,.36,1)}
+.concept-industry-card:hover .industry-image img{transform:scale(1.035)}
+.concept-industry-card .pill{background:#fffef5;box-shadow:0 4px 18px #173d3010;color:#304f43;font-size:14px}
+.concept-industry-card .industry-copy{padding:26px 28px}.concept-industry-card .industry-copy p{min-height:3.4em;line-height:1.6}
+.industry-browse-note{border-left:3px solid #8cb6a3;padding:15px 20px;margin-top:30px;font-size:16px;color:#476657;background:#ffffffb8;border-radius:0 10px 10px 0}
+.story-context{position:relative;margin:0 0 20px;overflow:hidden;border-radius:13px;aspect-ratio:2.8;background:#dce7df}
+.story-context img{width:100%;height:100%;object-fit:cover}.story-context:after{content:'';position:absolute;inset:35% 0 0;background:linear-gradient(transparent,#07251dcc)}
+.story-context figcaption{position:absolute;left:18px;right:18px;bottom:13px;color:white;font-size:13px;line-height:1.4;z-index:1}
+.story-stage{padding:28px;background:#eaf1ec}.story-stage-label{margin-bottom:18px}.story-card{box-shadow:0 8px 28px #123d2910}
+.story-step h3{line-height:1.2}.story-step[aria-selected=true]{background:#f0f5f1}.story-step{border-radius:10px;transition:background .2s,border-color .2s}
+.hospitality-jump-nav{background:white;border-bottom:1px solid var(--line)}.hospitality-jump-nav .shell{display:flex;gap:12px;flex-wrap:wrap;align-items:center;padding-block:16px}
+.hospitality-jump-nav a{font-size:14px;font-weight:700;padding:9px 15px;border-radius:8px;background:#edf4ef;transition:background .2s}.hospitality-jump-nav a:hover{background:#dcebdc}
+.concept-library{background:#edf3f1}.concept-film-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px}
+.watch-concept-card{min-width:0;background:white;border:1px solid #d7e3dc;border-radius:20px;overflow:hidden;box-shadow:0 5px 25px #143d2906;transition:transform .25s,box-shadow .25s}
+.watch-concept-card:hover{transform:translateY(-4px);box-shadow:0 15px 36px #143d2910}
+.concept-film-button{position:relative;display:block;width:100%;padding:0;border:0;background:#123c31;overflow:hidden;aspect-ratio:16/9}
+.concept-film-button img{width:100%;height:100%;object-fit:cover;transition:transform .5s}.concept-film-button:hover img{transform:scale(1.025)}
+.concept-play{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:52px;height:52px;border-radius:50%;display:grid;place-items:center;background:#fffef6e8;color:#153a2f;font-size:19px;padding-left:3px;box-shadow:0 4px 22px #0b302b35}
+.watch-concept-copy{padding:25px}.watch-concept-copy h3{font-size:27px;margin-top:13px}.watch-concept-copy p{color:#526b5e;margin:16px 0 20px;font-size:16px;min-height:3.2em}
+.concept-status{display:inline-flex;border:1px solid #d3dfd7;border-radius:5px;padding:3px 8px;font-size:13px;color:#42604e;font-weight:700}
+.visually-hidden{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.film-card:focus-visible,.concept-film-button:focus-visible{outline:3px solid #619a7c;outline-offset:-4px}.film-card .film-time{font-size:14px}
+@media(min-width:901px){.home-hero .hero-grid{min-height:560px}.home-hero{padding-top:56px}.home-hero .display{font-size:clamp(48px,5.6vw,80px)}.home-hero .hero-copy .lead{font-size:19px}.home-hero .hero-industries{margin-top:34px}}
+@media(max-width:1100px){.nav-links{gap:15px}.concept-film-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:700px){.concept-film-grid{grid-template-columns:1fr}.story-stage{padding:20px}.story-context{aspect-ratio:2.1}.industry-card .industry-image{height:235px}.concept-industry-card .industry-copy p{min-height:0}.hospitality-jump-nav .shell{gap:8px;padding-block:12px}.hospitality-jump-nav a{padding:8px 11px}.watch-concept-copy p{min-height:0}.nav-wrap{min-width:0}.story-context figcaption{font-size:12px}.hero-copy .lead{font-size:18px}}
+@media(prefers-reduced-motion:reduce){.concept-industry-card:hover .industry-image img,.watch-concept-card:hover,.concept-film-button:hover img{transform:none}.concept-industry-card .industry-image img,.watch-concept-card,.concept-film-button img,.story-step{transition:none}}
