@@ -1,0 +1,4 @@
+.netlify-bundles/
+.netlify/
+node_modules/
+.env*

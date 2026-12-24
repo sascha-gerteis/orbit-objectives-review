@@ -122,11 +122,10 @@
     departmentButtons.forEach(button=>{const selected=button.dataset.hpDepartment===id;button.setAttribute('aria-pressed',String(selected));button.classList.toggle('is-active',selected);});
     $('hp-dept-name').textContent=data.name; $('hp-dept-title').textContent=data.headline;
     $('hp-dept-description').textContent=data.description;
-    $('hp-dept-image').src=data.id==='commercial'?'/orbit-objectives-review/website/assets/team-sales.jpg':'/orbit-objectives-review/owner/media/help/staff-department-'+data.id+'.jpg'; $('hp-dept-image').alt=data.name+' department feature preview';
+    $('hp-dept-image').src='/orbit-objectives-review/assets/previews/live/dept-'+data.id+'.jpg'; $('hp-dept-image').alt=data.name+' department feature preview';
     $('hp-dept-number').textContent=String(index+1).padStart(2,'0')+' / 12';
     $('hp-dept-tools').replaceChildren(...data.tools.map(text=>{const li=document.createElement('li');li.textContent=text;return li;}));
     $('hp-dept-demo').href='/orbit-objectives-review/team/#/azure/staff?staff='+data.staff+'&tab=operations'; $('hp-dept-demo').textContent=data.cta;
-    $('hp-dept-guide').dataset.buyerGuide='staff-department-'+data.id;
     animate($('hp-dept-detail'));
   }
   departmentButtons.forEach(button=>button.addEventListener('click',()=>setDepartment(button.dataset.hpDepartment)));

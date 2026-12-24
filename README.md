@@ -6,12 +6,13 @@ A presentation demo of ORBIT, a business operating system that connects company 
 
 | Experience | Address |
 |---|---|
-| Demo switcher | https://sascha-gerteis.github.io/orbit-objectives-review/switch/ |
-| Website | https://sascha-gerteis.github.io/orbit-objectives-review/ |
-| Hospitality owner | https://sascha-gerteis.github.io/orbit-objectives-review/owner/ |
-| Hospitality employee | https://sascha-gerteis.github.io/orbit-objectives-review/team/ |
-| Aquaverse owner | https://sascha-gerteis.github.io/orbit-objectives-review/aquaverse/management.html |
-| Aquaverse employee | https://sascha-gerteis.github.io/orbit-objectives-review/aquaverse/team.html |
+| Website and Sunhaven theme park demo | https://orbit-tech.netlify.app |
+| Hospitality owner | https://orbit-hospitality.netlify.app |
+| Hospitality employee | https://orbit-hospitality-team.netlify.app |
+| Aquaverse owner | https://orbit-aquaverse-demo.netlify.app |
+| Aquaverse employee | https://orbit-aquaverse-team.netlify.app |
+
+See [NETLIFY_DEPLOYMENT.md](NETLIFY_DEPLOYMENT.md) to build and publish.
 
 ## How the demo saves changes
 
@@ -26,7 +27,7 @@ There is no server. Changes are saved in the visitor's own browser and shared be
 - Ask ORBIT answers from the demo records. No AI service is connected.
 - Automation rules are simulated. Bank, booking, payroll, camera and social media systems are not connected.
 - Sample decisions, ideas, department operating plans and the Aquaverse follower baseline are illustrative and live in `assets/strategy22/demo-seed.js`.
-- Some older films and guides show earlier releases and say so.
+- The concept film on the How it works page shows an earlier interface.
 
 ## Structure
 

@@ -11,3 +11,15 @@
 @media(min-width:901px){.aq-shell{align-items:start;overflow:visible}.aq-shell>.sidebar{position:sticky;top:0;height:100dvh;max-height:100dvh;align-self:start;overflow-y:auto;overscroll-behavior:contain}.aq-shell>.main{min-width:0;overflow:visible}}
 @media(max-width:600px){.aq-shell.aq-management-shell .sidebar>.p12-queue-nav{grid-template-columns:repeat(2,minmax(0,1fr))}.aq-shell.aq-management-shell .sidebar>.nav:not(.p12-queue-nav)>button{flex-direction:column;gap:2px;font-size:11px;padding:5px 2px;min-height:50px}}
 @media(prefers-reduced-motion:reduce){.aq-shell .aq-brand-home{transition:none!important}}
+
+/* Phone help buttons stay compact so they never hide the four goal shortcuts. */
+@media(max-width:760px){
+ .aq-shell .floating-help{flex-direction:column;gap:8px;right:12px}
+ .aq-shell .floating-help button,.aq-shell .floating-help button:first-child{width:46px;height:46px;min-height:46px;padding:0;justify-content:center;border-radius:50%}
+ .aq-shell .floating-help .ico{display:inline-flex}
+ .aq-shell .floating-help .ico svg{width:20px;height:20px}
+ .aq-shell .floating-help span:not(.ico){position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+ /* Today already shows these actions in the page. */
+ .aq-shell:has(.sidebar [data-section="Today"][aria-current="page"]) .floating-help button:first-child{display:none}
+ .aq-shell:not(.aq-management-shell):has(.sidebar [data-section="Today"][aria-current="page"]) .floating-help{display:none}
+}

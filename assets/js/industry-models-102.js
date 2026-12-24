@@ -668,8 +668,89 @@ function government(K) {
   ];
 }
 
+// Sunhaven's water park, kart track and garden golf, beside the original attractions plaza.
+function sunhavenDistricts(K, T) {
+  // Natural daylight colours: planted grass, warm paving and clear water.
+  for(const [m,c] of [['grass','#7d9a5c'],['palePaving','#bdb8a4'],['sandstone','#b09c76'],['ivory','#d6d1bf'],['sand','#d2b984'],['water','#3f9fae'],['court','#8fb35f'],['coral','#c65a40'],['safety','#dfa92f'],['sky','#4f9dbd'],['mint','#69b39b'],['teal','#1f5f56'],['asphalt','#4d5354']])if(K.materials[m])K.materials[m].color.set(c);
+  const lerpCurve=(pts,n,closed=false)=>new T.CatmullRomCurve3(pts.map(p=>new T.Vector3(...p)),closed,'catmullrom',.5).getPoints(n);
+  const flume=(name,pts,mat,r=.95)=>{
+    // Open half-pipe slide, with a visible inner water run and steel supports.
+    const line=lerpCurve(pts,70),pos=[],ix=[],seg=9;
+    line.forEach((p,i)=>{const a=line[Math.max(0,i-1)],b=line[Math.min(line.length-1,i+1)],t=b.clone().sub(a).normalize(),n=new T.Vector3(-t.z,0,t.x).normalize();
+      for(let j=0;j<=seg;j++){const q=PI+j*PI/seg,c=Math.cos(q)*r,h=Math.sin(q)*r;pos.push(p.x+n.x*c,p.y+h+r,p.z+n.z*c);}
+      if(i<line.length-1)for(let j=0;j<seg;j++){const k=i*(seg+1)+j;ix.push(k,k+1,k+seg+1,k+1,k+seg+2,k+seg+1);}});
+    const g=new T.BufferGeometry();g.setAttribute('position',new T.Float32BufferAttribute(pos,3));g.setIndex(ix);g.computeVertexNormals();
+    K.materials[mat].side=T.DoubleSide;K.mesh(name,g,K.materials[mat]);
+    for(let i=8;i<line.length-4;i+=10){const p=line[i];if(p.y>1.4)K.cylinder(name+' support',[p.x,p.y/2,p.z],.15,.2,p.y,'steelWhite',10);}
+  };
+  const ribbon=(name,pts,w,y,mat,edge,closed=true,n=90)=>{
+    const line=lerpCurve(pts.map(([x,z])=>[x,y,z]),n,closed);
+    for(let i=0;i<line.length-1;i++){const a=line[i],b=line[i+1],dx=b.x-a.x,dz=b.z-a.z,len=Math.hypot(dx,dz),yaw=Math.atan2(dx,dz),cx=(a.x+b.x)/2,cz=(a.z+b.z)/2;
+      if(edge)K.box(name+' edge',[cx,y-.05,cz],[w+.7,.12,len+.35],edge,[0,yaw,0]);
+      K.box(name,[cx,y+.03+(i%2)*.002,cz],[w,.07,len+.3],mat,[0,yaw,0]);}
+  };
+  const palms=(list)=>list.forEach(([x,z,h],i)=>K.palm([x,.2,z],h||8,i+3));
+
+  K.zone('lagoon');
+  K.box('water park lawn',[-66,.11,0],[50,.13,78],'grass');
+  K.box('water park promenade',[-41.5,.23,0],[5,.18,76],'palePaving');
+  K.box('lagoon sand beach',[-66,.24,21],[38,.12,26],'sand');
+  K.pool('lagoon wave pool',[-66,.5,17],28,17,.35);
+  for(let i=0;i<4;i++){const pts=[];for(let j=0;j<=14;j++)pts.push([-79+j*1.86,.5+.05*(j%2),11.5+i*3.4+Math.sin(j*.75+i*1.7)*.55]);K.tube('wave crest',pts,.26-i*.03,i>2?'white':'waterLight');}
+  K.box('wave generator house',[-66,2.2,7],[30,3.8,3],'teal');
+  K.box('wave generator roof',[-66,4.25,7],[31.5,.3,4.2],'white');
+  for(let i=0;i<7;i++){K.box('wave chamber opening',[-78+i*4,1.6,8.54],[2.6,2,.1],'dark');}
+  for(let i=0;i<9;i++){K.parasol('beach parasol',[-82+i*4,.3,29.5],1.5);K.lounger('beach lounger',[-83+i*4,.3,30],0,.8);K.lounger('beach lounger',[-81.2+i*4,.3,30],0,.8);}
+  for(const [x,z] of [[-51,12],[-51,21],[-81,12],[-81,21]]){K.box('lifeguard tower platform',[x,1.9,z],[1.5,.15,1.5],'white');for(const a of[-.6,.6])for(const b of[-.6,.6])K.cylinder('lifeguard tower leg',[x+a,1,z+b],.06,.06,1.9,'coral',8);K.box('lifeguard tower roof',[x,3.7,z],[1.9,.1,1.9],'coral');K.cylinder('lifeguard tower post',[x-.7,2.8,z],.05,.05,1.8,'white',8);person(K,x,z,0,'coral',2);}
+  [[-70,17],[-62,19],[-58,16],[-73,20],[-66,22]].forEach(([x,z],i)=>K.torus('inflatable swim ring',[x,.72,z],.62,.2,['coral','safety','sky','mint','white'][i]));
+
+  K.zone('slides');
+  K.box('slide plaza',[-66,.24,-22],[36,.12,30],'palePaving');
+  const tx=-72,tz=-31;
+  for(const h of [5,9,13]){K.box('slide tower deck',[tx,h,tz],[8.5,.35,6.5],'oak');for(const zz of [-3.2,3.2])K.box('slide tower guard rail',[tx,h+1,tz+zz],[8.5,.08,.08],'white');for(const xx of [-4.2,4.2])K.box('slide tower guard rail',[tx+xx,h+1,tz],[.08,.08,6.5],'white');}
+  for(const x of [-4,4])for(const z of [-3,3])K.cylinder('slide tower column',[tx+x,8.3,tz+z],.24,.3,16.4,'teal',12);
+  K.box('slide tower roof',[tx,16.7,tz],[10,.35,8],'coral');K.box('slide tower roof cap',[tx,17.2,tz],[7,.7,5],'coral');
+  for(let i=0;i<26;i++)K.box('slide tower stair',[tx-5.4-(i%2)*.02,.4+i*.49,tz-3+((i%13)<7?(i%13):13-(i%13))],[2.2,.12,.6],'white');
+  flume('canyon run slide',[[tx+4,13,tz+1],[tx+10,12,tz+1],[tx+14,10.4,tz+5],[tx+10,8.8,tz+9],[tx+5,7.4,tz+7],[tx+5,5.9,tz+12],[tx+11,4.2,tz+14],[tx+14,2.4,tz+17],[tx+14,.9,tz+21]],'coral');
+  flume('twist runner slide',[[tx+1,13,tz+3],[tx+1,11.6,tz+8],[tx-4,10,tz+11],[tx-8,8.4,tz+8],[tx-6,6.8,tz+5],[tx-1,5.2,tz+9],[tx-2,3.2,tz+15],[tx-1,1,tz+21]],'safety');
+  flume('trailblazer slide',[[tx-2,9,tz+3],[tx-6,7.8,tz+6],[tx-10,6,tz+11],[tx-7,4.2,tz+15],[tx-8,2.2,tz+18],[tx-8,.9,tz+21]],'sky');
+  for(let i=0;i<4;i++)flume('breeze racer lane '+i,[[tx+13+i*2.1,9.5,tz-2],[tx+13+i*2.1,7,tz+4],[tx+13+i*2.1,5.6,tz+8],[tx+13+i*2.1,2,tz+15],[tx+13+i*2.1,.9,tz+21]],['mint','coral','safety','sky'][i],.85);
+  K.box('racer start deck',[tx+16.2,9.4,tz-4],[9.5,.35,4],'oak');for(const x of [-4,4])for(const z of [-1.7,1.7])K.cylinder('racer deck column',[tx+16.2+x,4.7,tz-4+z],.2,.25,9.4,'teal',10);K.box('racer deck roof',[tx+16.2,12.6,tz-4],[10.5,.3,5],'teal');for(const x of [-4,4])K.cylinder('racer roof post',[tx+16.2+x,11,tz-4],.1,.1,3.1,'white',8);
+  K.pool('slide splash pool',[-66,.5,-6.6],33,6,.3);
+
+  K.zone('river');
+  ribbon('lazy river',[[-88,-34],[-89,0],[-88,34],[-66,36.5],[-45.6,34],[-45.6,0],[-45.6,-34],[-66,-37]],2.9,.36,'water','sandstone');
+  [[-88.6,-12],[-88.4,14],[-66,36.6],[-45.7,18],[-45.7,-16]].forEach(([x,z],i)=>K.torus('river ring',[x,.55,z],.7,.23,['safety','coral','white','mint','sky'][i]));
+  for(const [x,z] of [[-45.6,0],[-45.6,26]]){K.box('river footbridge',[x,1.35,z],[6.2,.25,3.4],'oak');for(const s of[-1.6,1.6])K.box('footbridge rail',[x,2.3,z+s],[6.2,.1,.1],'white');for(const s of[-1,1])K.box('footbridge ramp',[x+s*3.8,.8,z],[2,.2,3.4],'oak',[0,0,-s*.5]);}
+  palms([[-92,-30],[-92,-16,9],[-92,-2],[-92,12,9],[-92,27],[-84,34],[-74,33,9],[-58,33],[-49,31,9],[-49,-24],[-49,-10,7],[-84,-6,7],[-85,2,9],[-49,5,8],[-85,-24,9]]);
+
+  K.zone('speedway');
+  K.box('speedway infield',[66,.11,-20],[50,.13,38],'grass');
+  ribbon('kart circuit',[[46,-34],[66,-36],[86,-32],[86,-20],[74,-19],[72,-10],[84,-6],[74,-3],[54,-5],[47,-14],[58,-21],[60,-27],[47,-26]],3.4,.26,'asphalt','coral',true,120);
+  [[52,-34.6,1.5],[70,-35.6,1.6],[86,-24,3.1],[63,-3.6,-1.6],[50,-9.5,-2.4]].forEach(([x,z,yaw],i)=>{const m=['red','safety','sky','coral','white'][i];K.box('kart body',[x,.68,z],[1.1,.35,2],m,[0,yaw,0]);K.box('kart seat',[x,1,z],[.6,.55,.5],'dark',[0,yaw,0]);for(const a of[-.65,.65])for(const b of[-.65,.65])K.cylinder('kart wheel',[x+a*Math.cos(yaw)+b*Math.sin(yaw),.52,z-a*Math.sin(yaw)+b*Math.cos(yaw)],.24,.24,.2,'tire',12,[0,yaw,PI/2]);person(K,x,z,yaw,'navy',.5);});
+  K.box('speedway pit building',[66,2.1,-14],[9,3.8,5],'ivory');K.box('speedway pit roof',[66,4.2,-14],[10.5,.3,6.5],'coral');glassWall(K,'pit glazing',66,-11.45,8,2.7,.4,0,'glassLight');
+  K.box('start gantry',[60,4.4,-36.2],[.5,.8,6],'white');for(const z of[-39,-33.4])K.cylinder('start gantry post',[60,2.2,z],.12,.12,4.4,'steelBlue',10);
+
+  K.zone('golf');
+  K.box('garden golf lawn',[66,.12,19],[50,.14,36],'grass');
+  [[50,10,7,3],[62,8,4,6],[76,9,8,3.4],[85,17,3.4,7],[74,20,6,4],[60,20,7,3.4],[50,24,3.6,7],[63,31,8,3.2],[80,31,7,3.4]].forEach(([x,z,w,d],i)=>{K.box('golf green edge',[x,.27,z],[w+.5,.2,d+.5],'white');K.box('golf green',[x,.33,z],[w,.16,d],'court');K.cylinder('golf hole cup',[x+w*.32,.42,z+d*.22],.13,.13,.02,'dark',12);K.cylinder('golf flag pole',[x+w*.32,1.25,z+d*.22],.03,.03,1.7,'white',6);K.box('golf flag',[x+w*.32+.32,1.9,z+d*.22],[.6,.36,.03],['coral','safety','sky'][i%3]);});
+  K.cylinder('golf windmill tower',[62,2.6,12.8],.9,1.5,4.8,'white',10);K.cylinder('golf windmill cap',[62,5.4,12.8],.05,1.15,1.1,'coral',10);for(let i=0;i<4;i++)K.box('golf windmill sail',[62,4.4,14.1],[.4,4.8,.07],'oak',[0,0,i*PI/4+.3]);
+  for(const [x,z,h] of [[46,17,5],[56,14,6],[70,14,5],[80,24,6],[56,27,5],[70,26,6],[88,10,5.5],[88,28,6]])K.tree([x,.2,z],h,Math.abs(x*3+z));
+  ribbon('golf garden path',[[43,8],[55,16],[68,15],[80,14],[80,26],[68,28],[55,27],[43,30]],1.6,.22,'sandstone',null,false,60);
+
+  K.zone('festival');
+  const cx=22,cz=-34;
+  K.cylinder('carousel platform',[cx,.5,cz],5.2,5.4,.6,'ivory',32);K.cylinder('carousel centre',[cx,2.8,cz],1.1,1.1,4.4,'teal',20);K.cylinder('carousel canopy',[cx,5.9,cz],.4,5.9,2,'coral',24);K.cylinder('carousel canopy band',[cx,4.8,cz],5.9,5.9,.35,'white',32);K.sphere('carousel finial',[cx,7.1,cz],[.4,.5,.4],'safety');
+  for(let i=0;i<12;i++){const a=i*PI/6,r=i%2?3.9:2.6,x=cx+Math.cos(a)*r,z=cz+Math.sin(a)*r,y=1.9+.25*(i%3);K.cylinder('carousel pole',[x,2.8,z],.05,.05,4,'brass',8);K.box('carousel horse body',[x,y,z],[.42,.5,1.15],i%3?'white':'mint',[0,-a,0]);K.box('carousel horse neck',[x-Math.sin(a)*-.55,y+.45,z+Math.cos(a)*.55],[.28,.7,.32],i%3?'white':'mint',[.35,-a,0]);}
+  K.box('festival food hall',[-16,2.3,-35],[20,4.1,6.5],'cedar');K.box('food hall roof',[-16,4.6,-35],[22,.35,8.5],'oak');glassWall(K,'food hall glazing',-16,-31.7,18,3,.4,0,'warmGlass');
+  for(let i=0;i<6;i++)K.parasol('food terrace parasol',[-25+i*3.6,.3,-29],1.3);
+  K.cylinder('drop tower mast',[8,11.5,-34],.7,.9,22.6,'steelWhite',16);K.torus('drop tower gondola',[8,14.5,-34],1.9,.45,'coral');K.cylinder('drop tower crown',[8,23.2,-34],1.7,1.2,.8,'teal',20);K.cylinder('drop tower base',[8,.6,-34],3.4,3.6,.8,'ivory',28);
+  for(let i=0;i<10;i++){const x=-34+i*7.6;if(Math.abs(x)>6)planterTree(K,x,36,5,i+5);}
+}
+
 function attractions(K, T) {
-  site(K, 78, 64);
+  site(K, 188, 82);
+  sunhavenDistricts(K, T);
   K.box('park landscaping ground', [0, .11, -1], [76.5, .13, 61], 'grass');
   K.box('central promenade', [0, .22, 2], [12, .18, 54], 'palePaving');
   K.box('cross park promenade', [0, .23, 7], [68, .18, 8], 'palePaving');
@@ -768,6 +849,10 @@ function attractions(K, T) {
     hotspot('operations', 'Park operations', [-5,3.2,-20], 'The operations pavilion coordinates the response across guest areas and attractions.', 'Duty operations team', 'Assign the response and keep affected teams informed.'),
     hotspot('maintenance', 'Maintenance workshop', [32,3.8,-24], 'A dedicated service area supports inspections and repair work.', 'Maintenance team', 'Record the diagnosis, work and the checks required before release.'),
     hotspot('review', 'Duty manager review', [24,3,16], 'The staff work area brings the response and its evidence into view.', 'Duty manager', 'Confirm the outcome and capture any follow-up work for the next shift.')
+    ,hotspot('lagoon', 'Lagoon Splash Pool', [-66,2,17], 'The wave pool, sand beach and lifeguard posts are checked before guests arrive.', 'Lifeguards & water safety', 'Complete the opening inspection and confirm post coverage.', {direction:[-.2,.62,1],distance:62}),
+    hotspot('slides', 'Canyon slide complex', [-66,7,-24], 'Two slide towers feed eight runs into one supervised splash pool.', 'Park operations', 'Record the ride check, queue reading and any hold.', {direction:[.25,.5,1],distance:62}),
+    hotspot('speedway', 'Speedway Karts', [66,1.5,-19], 'The kart circuit has its own pit building, fleet and safety briefing.', 'Attractions team', 'Log fleet status and hand open faults to maintenance.', {direction:[.5,.75,1],distance:66}),
+    hotspot('golf', 'Garden Golf', [66,1.5,20], 'Nine holes set in a quiet garden beside the arrival plaza.', 'Park services', 'Check greens, paths and lighting before opening.', {direction:[.35,.72,1],distance:58})
   ];
 }
 
@@ -788,7 +873,7 @@ export function buildIndustryModel(THREE, slug) {
   const tall = id === 'real-estate' || id === 'attractions';
   return {
     group, kit, records: kit.records, hotspots,
-    camera: { position: tall ? [78, 66, 91] : [74, 67, 87], target: [0, tall ? 8 : 2.8, 0] },
+    camera: { position: id === 'attractions' ? [-62, 84, 126] : tall ? [78, 66, 91] : [74, 67, 87], target: [0, tall ? 8 : 2.8, 0] },
     dispose: () => kit.dispose()
   };
 }

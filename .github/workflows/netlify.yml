@@ -1,0 +1,29 @@
+name: Publish ORBIT to Netlify
+# Needs one repository secret, NETLIFY_AUTH_TOKEN. Without it the bundles are built and checked, and nothing is published.
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: netlify-${{ github.ref }}
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      NETLIFY_AUTH_TOKEN: ${{ github.event_name != 'pull_request' && github.ref == 'refs/heads/main' && secrets.NETLIFY_AUTH_TOKEN || '' }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Run model tests
+        run: for t in aquaverse/work/test-*.mjs; do node "$t"; done
+      - name: Build and check all five bundles
+        run: node scripts/build-netlify.mjs all
+      - name: Publish all five projects
+        if: env.NETLIFY_AUTH_TOKEN != ''
+        run: bash scripts/publish-netlify.sh
