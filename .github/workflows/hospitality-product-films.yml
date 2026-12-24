@@ -1,0 +1,41 @@
+name: Render ORBIT Hospitality product films
+on:
+  push:
+    branches: [hospitality-product-films]
+    paths:
+      - '.github/workflows/hospitality-product-films.yml'
+      - 'scripts/record-hospitality-films.mjs'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: hospitality-product-films
+  cancel-in-progress: false
+jobs:
+  record:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install recording tools
+        run: |
+          npm install --no-save playwright
+          npx playwright install --with-deps chromium
+          command -v ffmpeg || (sudo apt-get update && sudo apt-get install -y ffmpeg)
+      - name: Record actual hotel interfaces
+        run: node scripts/record-hospitality-films.mjs
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ORBIT-Hospitality-Product-Films
+          path: hospitality-films/
+          retention-days: 30
+      - name: Publish finished video assets
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add hospitality-films/
+          git commit -m "Publish recorded ORBIT Hospitality product films"
+          git push origin HEAD:hospitality-product-films
