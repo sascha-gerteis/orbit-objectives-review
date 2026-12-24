@@ -43,8 +43,10 @@
     const header = document.querySelector(selector);
     if (!header) return;
     const app = activeApp();
-    if (!companion[app]) return;
     const old = header.parentElement.querySelector('.oc13-workspace-nav');
+    // Park workspaces have independent entry URLs, with no website or companion switch.
+    if (app === 'parkOwner' || app === 'parkTeam') { old?.remove(); return; }
+    if (!companion[app]) return;
     // App render replaces the header; otherwise the existing strip needs no DOM writes.
     if (old && old.previousElementSibling === header && old.dataset.app === app) {
       const current = old.querySelector('[aria-current="page"]');
@@ -70,13 +72,13 @@
     summary.textContent = 'All demos';
     const menu = document.createElement('div');
     menu.className = 'oc13-workspace-options';
-    Object.entries(appNames).forEach(([id, name]) => menu.append(link(api, id, name, 'oc13-workspace-option', id === app)));
+    Object.entries(appNames).filter(([id]) => id === 'website' || id.startsWith('hotel')).forEach(([id, name]) => menu.append(link(api, id, name, 'oc13-workspace-option', id === app)));
     const all = document.createElement('a');
     all.className = 'oc13-workspace-option';
     all.textContent = 'Demo switcher';
     all.href = '/orbit-objectives-review/switch/#' + { hotelOwner: 'hospitality-owner', hotelTeam: 'hospitality-employee', parkOwner: 'aquaverse-owner', parkTeam: 'aquaverse-employee' }[app];
     if (window.top !== window) all.target = '_top';
-    if (window.top === window) menu.append(all);
+    // The public demo chooser must not expose dedicated client workspaces.
     details.append(summary, menu);
     const shared = window.ORBIT_SHARED;
     if (shared?.panel) {
