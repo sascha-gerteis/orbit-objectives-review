@@ -16,13 +16,14 @@ const out=path.join(root,'.netlify-bundles',name);
 const prefix='/orbit-objectives-review',dest=path.join(out,prefix.slice(1));
 const dedicated=name.startsWith('aquaverse'),publicSite=name==='website';
 const common=['assets','review-site','website','videos','shared13','shared14','orbit-links.js','orbit-package.js','orbit-ai-config.js'];
-const marketing=['index.html','themepark','industries','hospitality','demos','guides','watch','platform','start'];
-const entries=publicSite?[...common,...marketing]:dedicated?[...common,'aquaverse']:[...common,'owner','team',...marketing];
+const marketing=['index.html','themepark','industries','hospitality','demos','guides','watch','platform','product','start'];
+const entries=publicSite?[...common,...marketing,'owner/models','owner/media','shared12/videos']:dedicated?[...common,'aquaverse']:[...common,'owner','team',...marketing];
 const forbidden=/(?:^|\/)(?:\.git|\.github|\.netlify|node_modules|tests|server|backend|\.env[^/]*)(?:\/|$)/i;
 function allowed(src){
  const rel=path.relative(root,src).split(path.sep).join('/');
  if(forbidden.test(rel)||/\.(?:pem|key|pfx)$/i.test(rel))return false;
- if(!dedicated&&(/(?:^|\/)aquaverse(?:\/|$)/i.test(rel)||/(?:^|\/)(?:park-(?:owner|team|finance)|release13-park-|aquaverse-(?:owner|employee)|objective-automation\.webp)/i.test(rel)))return false;
+ if(publicSite&&(/^(?:review-site\/index\.html|assets\/strategy22(?:\/|$))/.test(rel)))return false;
+ if(!dedicated&&(/(?:^|\/)aquaverse(?:\/|$)/i.test(rel)||/(?:^|\/)(?:park-(?:owner|team|finance)|release(?:12|13)-park-|aquaverse-(?:owner|employee)|objective-automation\.webp)/i.test(rel)))return false;
  return true;
 }
 fs.rmSync(out,{recursive:true,force:true});fs.mkdirSync(dest,{recursive:true});
@@ -35,7 +36,7 @@ const host='https://orbit-tech.netlify.app',hotel='https://orbit-hospitality.net
 const redirects=['/ '+prefix+view.entry+' 302'];
 if(publicSite){
  redirects.push(prefix+'/owner/* '+hotel+prefix+'/owner/:splat 302',prefix+'/team/* '+team+prefix+'/team/:splat 302','/owner/* '+hotel+prefix+'/owner/:splat 302','/team/* '+team+prefix+'/team/:splat 302');
- for(const route of ['themepark','industries','hospitality','demos','guides','watch','platform','start'])redirects.push('/'+route+' '+prefix+'/'+route+'/ 302','/'+route+'/* '+prefix+'/'+route+'/:splat 302');
+ for(const route of ['themepark','industries','hospitality','demos','guides','watch','platform','product','start'])redirects.push('/'+route+' '+prefix+'/'+route+'/ 302','/'+route+'/* '+prefix+'/'+route+'/:splat 302');
 }else if(dedicated){
  redirects.push('/aquaverse/* '+prefix+'/aquaverse/:splat 302');
 }else{
