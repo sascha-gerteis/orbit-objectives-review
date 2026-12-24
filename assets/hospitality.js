@@ -11,62 +11,21 @@
     element.classList.add('hp-panel-enter');
   };
 
-  // The original concept film is decorative here; selecting a property shows its actual model.
-  const heroVideo = $('hp-hero-video'), heroControl = $('hp-motion-toggle'), propertyImage = $('hp-property-image');
-  let heroManuallyPaused = true, heroVisible = true, showingProperty = true;
-  const properties = {
-    city: { name:'Harbour City', type:'3-star city hotel · 80 sample rooms' },
-    azure: { name:'Azure Bay', type:'4-star beach resort · 180 sample rooms' },
-    grand: { name:'Grand Meridian', type:'5-star full-service hotel · 280 sample rooms' }
+  // Keep the original property explorer, without the outdated concept clip.
+  const propertyImage=$('hp-property-image');
+  const properties={
+    city:{name:'Harbour City',type:'3-star city hotel · 80 sample rooms'},
+    azure:{name:'Azure Bay',type:'4-star beach resort · 180 sample rooms'},
+    grand:{name:'Grand Meridian',type:'5-star full-service hotel · 280 sample rooms'}
   };
-  function updateHeroControl() {
-    const paused = heroVideo.paused || showingProperty;
-    heroControl.textContent = paused ? 'Play concept excerpt' : 'Pause concept excerpt';
-    heroControl.setAttribute('aria-label', paused ? 'Play concept excerpt' : 'Pause concept excerpt');
-    heroControl.setAttribute('aria-pressed', String(!paused));
-  }
-  function playHero() {
-    showingProperty = false;
-    propertyImage.hidden = true;
-    heroVideo.hidden = false;
-    $('hp-property-caption').textContent = 'Original concept film excerpt.';
-    all('[data-hp-property]').forEach(b => b.setAttribute('aria-pressed','false'));
-    heroVideo.play().then(updateHeroControl).catch(updateHeroControl);
-  }
-  if (heroVideo && heroControl) {
-    if (reduced.matches) { heroVideo.autoplay = false; heroVideo.pause(); }
-    heroControl.addEventListener('click', () => {
-      if (heroVideo.paused || showingProperty) { heroManuallyPaused = false; playHero(); }
-      else { heroManuallyPaused = true; heroVideo.pause(); }
-      updateHeroControl();
-    });
-    heroVideo.addEventListener('play', updateHeroControl);
-    heroVideo.addEventListener('pause', updateHeroControl);
-    heroVideo.addEventListener('error', () => {
-      heroVideo.hidden = true; propertyImage.hidden = false; showingProperty = true;
-      $('hp-property-caption').textContent = 'Azure Bay · architectural concept model';
-      heroControl.textContent = 'Play motion'; updateHeroControl();
-    });
-    if ('IntersectionObserver' in window) new IntersectionObserver(entries => {
-      entries.forEach(entry => {
-        heroVisible = entry.isIntersecting;
-        if (!heroVisible) heroVideo.pause();
-        else if (!heroManuallyPaused && !showingProperty && !reduced.matches) heroVideo.play().catch(()=>{});
-      });
-    }, {threshold:.15}).observe(heroVideo.closest('.hp-hotel-scene'));
-    all('[data-hp-property]').forEach(button => button.addEventListener('click', () => {
-      const id = button.dataset.hpProperty, p = properties[id];
-      if (!p) return;
-      showingProperty = true; heroManuallyPaused = true; heroVideo.pause(); heroVideo.hidden = true;
-      propertyImage.src = '/orbit-objectives-review/website/assets/'+id+'.jpg';
-      propertyImage.alt = p.name+' architectural concept model';
-      propertyImage.hidden = false;
-      $('hp-property-caption').textContent = p.name+' · '+p.type;
-      all('[data-hp-property]').forEach(b => b.setAttribute('aria-pressed',String(b === button)));
-      animate(propertyImage); updateHeroControl();
-    }));
-    updateHeroControl();
-  }
+  all('[data-hp-property]').forEach(button=>button.addEventListener('click',()=>{
+    const id=button.dataset.hpProperty,p=properties[id];if(!p)return;
+    propertyImage.src='/orbit-objectives-review/website/assets/'+id+'.jpg';
+    propertyImage.alt=p.name+' architectural concept model';
+    $('hp-property-caption').textContent=p.name+' · '+p.type;
+    all('[data-hp-property]').forEach(x=>x.setAttribute('aria-pressed',String(x===button)));
+    animate(propertyImage);
+  }));
 
   function keyboardTabs(event, buttons, current, setter) {
     if (!['ArrowRight','ArrowDown','ArrowLeft','ArrowUp','Home','End'].includes(event.key)) return;
@@ -122,19 +81,23 @@
     departmentButtons.forEach(button=>{const selected=button.dataset.hpDepartment===id;button.setAttribute('aria-pressed',String(selected));button.classList.toggle('is-active',selected);});
     $('hp-dept-name').textContent=data.name; $('hp-dept-title').textContent=data.headline;
     $('hp-dept-description').textContent=data.description;
-    $('hp-dept-image').src=data.id==='commercial'?'/orbit-objectives-review/website/assets/team-sales.jpg':'/orbit-objectives-review/owner/media/help/staff-department-'+data.id+'.jpg'; $('hp-dept-image').alt=data.name+' department feature preview';
+    $('hp-dept-image').src=data.id==='commercial'?'/orbit-objectives-review/website/assets/team-sales.jpg':'/orbit-objectives-review/website/assets/dept-'+data.photo+'.jpg'; $('hp-dept-image').alt=data.name+' department reference image';
     $('hp-dept-number').textContent=String(index+1).padStart(2,'0')+' / 12';
     $('hp-dept-tools').replaceChildren(...data.tools.map(text=>{const li=document.createElement('li');li.textContent=text;return li;}));
     $('hp-dept-demo').href='/orbit-objectives-review/team/#/azure/staff?staff='+data.staff+'&tab=operations'; $('hp-dept-demo').textContent=data.cta;
-    $('hp-dept-guide').dataset.buyerGuide='staff-department-'+data.id;
+    $('hp-dept-guide').href='/orbit-objectives-review/guides/#'+data.id;
     animate($('hp-dept-detail'));
   }
   departmentButtons.forEach(button=>button.addEventListener('click',()=>setDepartment(button.dataset.hpDepartment)));
 
-  // Stop background activity while a film is open or the page is hidden.
-  document.addEventListener('click',event=>{if(event.target.closest('[data-film-src]')){heroVideo.pause();stopFlow();}});
-  document.addEventListener('orbit:pause-media',()=>{heroVideo.pause();stopFlow();});
-  document.addEventListener('visibilitychange',()=>{if(document.hidden){heroVideo.pause();stopFlow();}else if(heroVisible&&!heroManuallyPaused&&!showingProperty&&!reduced.matches)heroVideo.play().catch(()=>{});});
-  reduced.addEventListener('change',event=>{if(event.matches){heroManuallyPaused=true;heroVideo.pause();stopFlow();}updateHeroControl();});
-  updateFlowControl();
+  // Retain the handover controls and share action after retiring the old media dialog.
+  const prev=$('buyer-prev-step'),next=$('buyer-next-step'),count=$('buyer-step-count');
+  function syncStep(i){if(prev)prev.disabled=i===0;if(next){next.disabled=i===steps.length-1;next.textContent=i===steps.length-1?'Complete':'Next step';}if(count)count.textContent='Step '+(i+1)+' of '+steps.length;}
+  document.addEventListener('orbit:flow-step',e=>syncStep(e.detail));
+  prev?.addEventListener('click',()=>{if(activeStep>0)setStep(activeStep-1,true);});
+  next?.addEventListener('click',()=>{if(activeStep<steps.length-1)setStep(activeStep+1,true);});
+  $('buyer-share')?.addEventListener('click',async()=>{const status=$('buyer-share-status'),url=new URL('/orbit-objectives-review/hospitality/',location.href).href;try{await navigator.clipboard.writeText(url);status.textContent='Hospitality link copied.';}catch{status.textContent='Share this link: '+url;}});
+  document.addEventListener('visibilitychange',()=>{if(document.hidden)stopFlow();});
+  reduced.addEventListener('change',event=>{if(event.matches)stopFlow();});
+  updateFlowControl();syncStep(0);
 })();
