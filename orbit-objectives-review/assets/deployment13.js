@@ -1,0 +1,11 @@
+/* Public website navigation: the hotel dashboards are separately hosted. */
+(()=>{'use strict';const prefix='/orbit-objectives-review',hotel='https://orbit-hospitality.netlify.app',team='https://orbit-hospitality-team.netlify.app';
+const routes=Object.freeze({website:prefix+'/',hotelOwner:hotel+'/#/group/home',hotelTeam:team+'/#/azure/staff?staff=person-0159&tab=today'}),labels=Object.freeze({website:'ORBIT website',hotelOwner:'Hotel management',hotelTeam:'Hotel employee'}),config=Object.freeze({app:'website',urls:routes,available:Object.keys(routes),release:'multi-page-website'});
+function safe(s){try{const u=new URL(s,location.href);return /^https?:$/.test(u.protocol)&&!u.username&&!u.password?u:null}catch{return null}}
+function local(p){return p===prefix||p.startsWith(prefix+'/')?p.slice(prefix.length)||'/':p}
+function resolve(href){if(!href||/^(?:#|mailto:|tel:|javascript:|data:|blob:)/i.test(href))return href;const u=safe(href);if(!u||u.origin!==location.origin)return href;const p=local(u.pathname);if(/^\/(?:aquaverse|switch|review-site\/aquaverse)(?:\/|$)/i.test(p))return null;if(/^\/owner(?:\/(?:index\.html)?)?$/.test(p))return hotel+'/'+u.search+u.hash;if(/^\/team(?:\/(?:index\.html)?)?$/.test(p))return team+'/'+u.search+u.hash;if(href.startsWith('/')&&!href.startsWith('//')&&!href.startsWith(prefix+'/')&&href!==prefix)return prefix+p+u.search+u.hash;return href}
+function url(app,route){if(!routes[app])return routes.website;if(!route)return routes[app];if(app==='hotelOwner'||app==='hotelTeam'){const u=safe(route);return u?(app==='hotelOwner'?hotel:team)+'/'+u.search+u.hash:routes[app]}return resolve(route)||routes.website}
+function rewrite(root=document){root.querySelectorAll?.('a[href]').forEach(a=>{const h=a.getAttribute('href'),v=resolve(h);if(v===null)a.remove();else if(v!==h)a.setAttribute('href',v)})}
+window.OrbitLinks=Object.freeze({resolve,url,safe,routes,labels,config,rewrite});
+function start(){rewrite();let queued=false;new MutationObserver(()=>{if(queued)return;queued=true;queueMicrotask(()=>{queued=false;rewrite()})}).observe(document.body,{childList:true,subtree:true,attributes:true,attributeFilter:['href']});document.documentElement.dataset.orbitRelease=config.release}
+document.readyState==='loading'?document.addEventListener('DOMContentLoaded',start):start()})();

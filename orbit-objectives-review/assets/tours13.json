@@ -1,0 +1,62 @@
+[
+  {
+    "id": "hotel-owner",
+    "title": "Hotel management",
+    "video": "/orbit-objectives-review/videos/release13-hotel-owner.mp4",
+    "poster": "/orbit-objectives-review/videos/release13-hotel-owner.jpg",
+    "captions": "/orbit-objectives-review/videos/release13-hotel-owner.vtt",
+    "screenshotOrientation": true,
+    "narration": false,
+    "burnedCaptions": true,
+    "duration": 28,
+    "chapters": [
+      {
+        "start": 0,
+        "title": "Today's essentials"
+      },
+      {
+        "start": 7,
+        "title": "Ask a question in your own words"
+      },
+      {
+        "start": 14,
+        "title": "Find the next useful action"
+      },
+      {
+        "start": 21,
+        "title": "Read the answer and its source"
+      }
+    ],
+    "route": "/orbit-objectives-review/owner/#/group/home"
+  },
+  {
+    "id": "hotel-team",
+    "title": "Hotel employee",
+    "video": "/orbit-objectives-review/videos/release13-hotel-team.mp4",
+    "poster": "/orbit-objectives-review/videos/release13-hotel-team.jpg",
+    "captions": "/orbit-objectives-review/videos/release13-hotel-team.vtt",
+    "screenshotOrientation": true,
+    "narration": false,
+    "burnedCaptions": true,
+    "duration": 28,
+    "chapters": [
+      {
+        "start": 0,
+        "title": "Start with your shift"
+      },
+      {
+        "start": 7,
+        "title": "Ask about your work"
+      },
+      {
+        "start": 14,
+        "title": "Complete and hand over"
+      },
+      {
+        "start": 21,
+        "title": "Keep personal statements personal"
+      }
+    ],
+    "route": "/orbit-objectives-review/team/#/azure/staff?staff=person-0602&tab=today"
+  }
+]

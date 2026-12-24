@@ -1,0 +1,1 @@
+ORBIT website only. Upload the extracted folder (the one containing index.html, _redirects and orbit-objectives-review/) to orbit-tech's existing Deploys page. Do not upload to dashboard projects. Includes the dedicated Hospitality experience, 3D architecture assets, films, product pages and fictional theme park. Source commit 735f919f1fc00acd35396b3a2e74efe368f665c2.

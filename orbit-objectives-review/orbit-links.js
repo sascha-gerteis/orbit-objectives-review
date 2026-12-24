@@ -1,0 +1,1 @@
+window.ORBIT_DEPLOYMENT={release:'multi-page-website',app:'website',urls:{website:'/',hotelOwner:'https://orbit-hospitality.netlify.app/',hotelTeam:'https://orbit-hospitality-team.netlify.app/'},available:['website','hotelOwner','hotelTeam']};
