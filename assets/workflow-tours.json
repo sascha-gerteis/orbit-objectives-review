@@ -1,0 +1,674 @@
+[
+  {
+    "id": "overview",
+    "group": "Management",
+    "title": "Find what needs your attention",
+    "scenario": "A department misses its target while work is awaiting review.",
+    "dep": "overview",
+    "route": "/owner/#/group/home",
+    "image": "assets/previews/hotel-owner-13.jpg",
+    "steps": [
+      {
+        "title": "Check the operating picture",
+        "action": "Choose All hotels or a single property on Today. Read the company objective and the Attention shortcut.",
+        "field": "Hotel scope",
+        "value": "Azure Bay",
+        "status": "Priority visible"
+      },
+      {
+        "title": "Open the exception",
+        "action": "Select Attention or Tasks. Identify the overdue or blocked item, its due time and assignee.",
+        "field": "Responsible person",
+        "value": "Department lead",
+        "status": "Needs action"
+      },
+      {
+        "title": "Decide and follow through",
+        "action": "Open the task brief. Set a clear next action or review the submitted result. Use Reports for the supporting records.",
+        "field": "Decision",
+        "value": "Named owner + deadline",
+        "status": "Follow-up recorded"
+      }
+    ]
+  },
+  {
+    "id": "employee",
+    "group": "Employee",
+    "title": "Finish a shift with a useful handover",
+    "scenario": "An employee starts a shift with two assignments and a department target.",
+    "dep": "employee",
+    "route": "/team/#/azure/staff?staff=person-0158&tab=today",
+    "image": "assets/previews/hotel-team-13.jpg",
+    "steps": [
+      {
+        "title": "Read today's goal",
+        "action": "On Today, check the goal, assigned task, deadline and checklist before beginning.",
+        "field": "My assignment",
+        "value": "Prepare tomorrow's booking brief",
+        "status": "Ready"
+      },
+      {
+        "title": "Do the work",
+        "action": "Open the assignment and record progress. Use My Department for the relevant tools. Explain any blocker.",
+        "field": "Progress",
+        "value": "Brief prepared; waiting for confirmation",
+        "status": "In progress"
+      },
+      {
+        "title": "Submit the result",
+        "action": "Attach the requested evidence or note, then submit for review. Finish the daily update with achievements, learning and handover.",
+        "field": "Shift update",
+        "value": "Brief submitted; confirm group size tomorrow",
+        "status": "Awaiting review"
+      }
+    ]
+  },
+  {
+    "id": "commercial",
+    "group": "Sales & marketing",
+    "title": "Turn a group enquiry into a booking",
+    "scenario": "A company asks for a 120-person event quotation at Azure Bay.",
+    "dep": "commercial",
+    "route": "/owner/#/azure/departments/commercial?deptView=records&tab=leads",
+    "image": "website/assets/team-sales.jpg",
+    "steps": [
+      {
+        "title": "Qualify the opportunity",
+        "action": "Open Sales & marketing → Records & tools → Sales pipeline. Review the enquiry and follow-up date. Confirm event date, guest count and decision maker.",
+        "field": "Enquiry",
+        "value": "120 guests · corporate dinner",
+        "status": "Qualified"
+      },
+      {
+        "title": "Prepare a quotation",
+        "action": "Open the commercial employee's My Department. Use Quotation drafts to record the proposed package, inclusions and price. Check the date before promising availability.",
+        "field": "Draft quote",
+        "value": "120 × ฿1,200 = ฿144,000 (illustrative)",
+        "status": "Draft"
+      },
+      {
+        "title": "Follow up and confirm",
+        "action": "Give the lead a named owner and next contact date. Record the customer's decision and confirmed event separately; do not treat a draft as revenue.",
+        "field": "Next action",
+        "value": "Confirm date and deposit with client",
+        "status": "Follow-up due"
+      }
+    ]
+  },
+  {
+    "id": "marketing",
+    "group": "Sales & marketing",
+    "title": "Turn a campaign goal into daily work",
+    "scenario": "The hotel wants to reach a monthly follower or enquiry target.",
+    "dep": "commercial",
+    "route": "/owner/#/azure/departments/commercial?deptView=records&tab=channels",
+    "image": "website/assets/team-sales.jpg",
+    "steps": [
+      {
+        "title": "Find the gap",
+        "action": "Open Sales & marketing → Records & tools → Channels. Compare the reported audience and activity with the department goal.",
+        "field": "Sample goal",
+        "value": "1,000 new followers; 620 recorded",
+        "status": "380 remaining"
+      },
+      {
+        "title": "Plan the next action",
+        "action": "Open Calendar or Campaigns. Set a content brief, channel, date and assigned creator. Use a task to request the finished asset.",
+        "field": "Content brief",
+        "value": "Poolside weekend offer · short video",
+        "status": "Assigned"
+      },
+      {
+        "title": "Review the result",
+        "action": "Compare the published content's recorded results with the goal. Inspect its source and decide what to repeat. These demos do not publish ads or posts externally.",
+        "field": "Review",
+        "value": "Record actual enquiries and follower change",
+        "status": "Ready to assess"
+      }
+    ]
+  },
+  {
+    "id": "rooms",
+    "group": "Front office & rooms",
+    "title": "Get a room ready for the next arrival",
+    "scenario": "A guest is due at 15:00 but the assigned room has not passed inspection.",
+    "dep": "rooms",
+    "route": "/owner/#/azure/departments/rooms?deptView=records&tab=rooms",
+    "image": "website/assets/dept-rooms.jpg",
+    "steps": [
+      {
+        "title": "Check arrival and room status",
+        "action": "Open Front office → Records & tools → Room board or Reservations. Check the arrival time and current readiness.",
+        "field": "Room 412",
+        "value": "Arrival 15:00 · inspection pending",
+        "status": "Not ready"
+      },
+      {
+        "title": "Coordinate the next step",
+        "action": "Check housekeeping's cleaning and inspection status. Open or assign a linked task for the outstanding defect or inspection; record an alternative if the guest arrives early.",
+        "field": "Next action",
+        "value": "Inspection required; front office informed",
+        "status": "Waiting for inspection"
+      },
+      {
+        "title": "Confirm readiness",
+        "action": "Inspect the recorded outcome and follow the hotel's release procedure. Only update the room status when the required checks are complete.",
+        "field": "Room 412",
+        "value": "Inspection result recorded",
+        "status": "Ready for authorized release"
+      }
+    ]
+  },
+  {
+    "id": "housekeeping",
+    "group": "Housekeeping",
+    "title": "Release a cleaned room after inspection",
+    "scenario": "Room 412 has checked out, and a new arrival is expected this afternoon.",
+    "dep": "housekeeping",
+    "route": "/owner/#/azure/departments/housekeeping?deptView=records&tab=rooms",
+    "image": "website/assets/dept-housekeeping.jpg",
+    "steps": [
+      {
+        "title": "Find the next room",
+        "action": "Open Housekeeping → Records & tools → Room readiness. Check room state and the schedule before assigning the next clean.",
+        "field": "Room 412",
+        "value": "Checkout complete · cleaning required",
+        "status": "Queued"
+      },
+      {
+        "title": "Record the clean and defects",
+        "action": "Open the employee's cleaning/checklist work. Record completion and any missing linen or equipment defect. Raise the defect as a separate follow-up.",
+        "field": "Cleaning record",
+        "value": "Clean complete · bathroom fitting needs attention",
+        "status": "Check required"
+      },
+      {
+        "title": "Inspect and hand over",
+        "action": "Review the inspection outcome. Keep any unresolved defect visible and confirm with front office before room release.",
+        "field": "Inspection",
+        "value": "Passed after issue reviewed",
+        "status": "Ready for authorized release"
+      }
+    ]
+  },
+  {
+    "id": "engineering",
+    "group": "Engineering",
+    "title": "Follow a broken air conditioner to verified repair",
+    "scenario": "Front office reports that the air conditioner in room 412 is not cooling.",
+    "dep": "engineering",
+    "route": "/owner/#/azure/departments/engineering?deptView=records&tab=workorders",
+    "image": "website/assets/dept-engineering.jpg",
+    "steps": [
+      {
+        "title": "Open the fault record",
+        "action": "Open Engineering → Records & tools → Work orders. Inspect the location, reported symptoms and responsible technician.",
+        "field": "Work order",
+        "value": "Room 412 · AC not cooling",
+        "status": "Reported"
+      },
+      {
+        "title": "Record diagnosis and parts",
+        "action": "Record the actual diagnosis. If parts are required, check Parts & stock and raise a purchase request for the appropriate approval.",
+        "field": "Parts request",
+        "value": "Replacement part · stock unavailable",
+        "status": "Waiting for approval"
+      },
+      {
+        "title": "Repair and verify",
+        "action": "Record the repair and test evidence. Submit the work for review; housekeeping and the duty manager retain their own room release checks.",
+        "field": "Repair record",
+        "value": "Test result attached · reviewer notified",
+        "status": "Awaiting verification"
+      }
+    ]
+  },
+  {
+    "id": "food",
+    "group": "Food & beverage",
+    "title": "Remove expired stock before service",
+    "scenario": "A kitchen check identifies an ingredient past its expiry date.",
+    "dep": "food",
+    "route": "/owner/#/azure/departments/food?deptView=records&tab=recipes",
+    "image": "website/assets/dept-food.jpg",
+    "steps": [
+      {
+        "title": "Find the ingredient",
+        "action": "Open Food & beverage → Records & tools → Recipes & stock. Check the affected batch and the kitchen checklist.",
+        "field": "Ingredient batch",
+        "value": "Expiry flagged · 6 kg (sample)",
+        "status": "Do not use"
+      },
+      {
+        "title": "Record the exception",
+        "action": "Follow the kitchen's food-safety procedure, isolate affected stock and record the quantity and disposition. Check whether a replenishment request is needed.",
+        "field": "Stock exception",
+        "value": "6 kg removed from usable stock",
+        "status": "Recorded"
+      },
+      {
+        "title": "Review before service",
+        "action": "Confirm the replacement or approved menu change with the responsible kitchen lead. Review stock movements and keep the exception visible in the handover.",
+        "field": "Service plan",
+        "value": "Replacement stock reviewed",
+        "status": "Manager review"
+      }
+    ]
+  },
+  {
+    "id": "guest",
+    "group": "Guest services & events",
+    "title": "Resolve a complaint before the guest leaves",
+    "scenario": "A guest reports that an item was left in a room safe.",
+    "dep": "guest",
+    "route": "/owner/#/azure/departments/guest?deptView=records&tab=requests",
+    "image": "website/assets/dept-guest.jpg",
+    "steps": [
+      {
+        "title": "Record the guest request",
+        "action": "Open Guest services → Records & tools → Requests. Record room, contact and the item description without exposing private details unnecessarily.",
+        "field": "Case",
+        "value": "Forgotten item in room safe",
+        "status": "Open"
+      },
+      {
+        "title": "Assign authorized support",
+        "action": "Coordinate with front office and the duty manager. Follow the hotel's safe-access procedure; do not open a safe based on an app instruction alone.",
+        "field": "Handover",
+        "value": "Authorized manager notified",
+        "status": "Assigned"
+      },
+      {
+        "title": "Confirm the outcome",
+        "action": "Record the approved recovery and guest acknowledgement, or the next follow-up time if unresolved. Review the case history before closure.",
+        "field": "Outcome",
+        "value": "Recovery recorded · guest notified",
+        "status": "Review complete"
+      }
+    ]
+  },
+  {
+    "id": "finance",
+    "group": "Finance",
+    "title": "Compare the operating plan with cash needs",
+    "scenario": "Management is considering an equipment purchase while cash collections are delayed.",
+    "dep": "finance",
+    "route": "/owner/#/azure/departments/finance?deptView=records&tab=budgets",
+    "image": "assets/previews/finance-10.jpg",
+    "steps": [
+      {
+        "title": "Read actuals first",
+        "action": "Open Finance → Records & tools → Budget & forecast. Check property, reporting period, actual revenue and costs before changing a forecast.",
+        "field": "Planning input",
+        "value": "Actual results kept separate",
+        "status": "Baseline"
+      },
+      {
+        "title": "Test a conservative scenario",
+        "action": "Open the forecast assumptions. Compare base and conservative inputs; enter expected collection delays and planned spending in the relevant cash or capital assumptions.",
+        "field": "Scenario",
+        "value": "Later receipts + planned equipment spend",
+        "status": "Projected"
+      },
+      {
+        "title": "Check the cash position",
+        "action": "Open the 13-week cash view, review the lowest projected balance and supporting assumptions. Record the decision without modifying historical actuals.",
+        "field": "Decision",
+        "value": "Review cash before approving purchase",
+        "status": "Ready for management"
+      }
+    ]
+  },
+  {
+    "id": "foc",
+    "group": "Finance",
+    "title": "Trace staff complimentary benefits",
+    "scenario": "An employee requests a complimentary room benefit for a family member.",
+    "dep": "finance",
+    "route": "/owner/#/city/departments/finance?tab=foc",
+    "image": "assets/previews/staff-foc-12.jpg",
+    "steps": [
+      {
+        "title": "Review the request",
+        "action": "Open the property Finance workspace and Staff FOC. Check employee, beneficiary, reason, period and allowance.",
+        "field": "FOC request",
+        "value": "One complimentary room · family benefit",
+        "status": "Requested"
+      },
+      {
+        "title": "Separate approval and issue",
+        "action": "Use the authorized approval workflow. Record issuance only after the appropriate independent decision; keep the approved allowance visible.",
+        "field": "Benefit",
+        "value": "Approval and issue recorded separately",
+        "status": "Issued"
+      },
+      {
+        "title": "Record actual redemption",
+        "action": "Review actual use and remaining allowance. Distinguish reference value from estimated cost, and inspect the history if a correction is needed.",
+        "field": "Ledger",
+        "value": "Actual redemption and remaining allowance",
+        "status": "Reconciled"
+      }
+    ]
+  },
+  {
+    "id": "service-charge",
+    "group": "Finance",
+    "title": "Review service charge before payroll",
+    "scenario": "Finance must verify the month's distributable service-charge pool.",
+    "dep": "finance",
+    "route": "/owner/#/city/departments/finance?tab=service-charge",
+    "image": "assets/previews/service-charge-12.jpg",
+    "steps": [
+      {
+        "title": "Check the pool",
+        "action": "Open Service charge for a property and month. Inspect collected amounts, adjustments and the distributable total.",
+        "field": "Example pool",
+        "value": "Collected amount less approved adjustments",
+        "status": "Draft"
+      },
+      {
+        "title": "Review allocations",
+        "action": "Check eligible employees and the configured sample allocation basis. Confirm the allocation total reconciles to the pool.",
+        "field": "Allocation",
+        "value": "Employee-level amounts checked",
+        "status": "Ready for review"
+      },
+      {
+        "title": "Approve and record payment",
+        "action": "Follow the review and lock workflow, then record the demonstration payout. Employee statements and remaining balances should reflect recorded payments.",
+        "field": "Payment record",
+        "value": "Paid amount distinguished from allocation",
+        "status": "Recorded"
+      }
+    ]
+  },
+  {
+    "id": "people",
+    "group": "People & culture",
+    "title": "Cover a shift after approved leave",
+    "scenario": "An employee has approved leave during tomorrow's busy breakfast shift.",
+    "dep": "people",
+    "route": "/owner/#/azure/departments/people?deptView=records&tab=roster",
+    "image": "assets/previews/owner-people-10.jpg",
+    "steps": [
+      {
+        "title": "Check absence and roster",
+        "action": "Open People & culture → Records & tools → Rosters, and review leave and coverage in People. Confirm the affected hours.",
+        "field": "Shift",
+        "value": "Breakfast · 06:00–14:00",
+        "status": "Coverage gap"
+      },
+      {
+        "title": "Find the responsible cover",
+        "action": "Review the team and assigned positions. Confirm a qualified available colleague with the supervisor and update the approved roster.",
+        "field": "Cover",
+        "value": "Named colleague + confirmed shift",
+        "status": "Proposed"
+      },
+      {
+        "title": "Review attendance and handover",
+        "action": "Check the revised schedule and later attendance exceptions. Keep approved leave separate from absence or missed clock-in.",
+        "field": "Roster",
+        "value": "Coverage and approval recorded",
+        "status": "Covered"
+      }
+    ]
+  },
+  {
+    "id": "purchasing",
+    "group": "Purchasing & stores",
+    "title": "Order a part and verify its delivery",
+    "scenario": "Engineering needs a replacement part that is below stock level.",
+    "dep": "purchasing",
+    "route": "/owner/#/azure/departments/purchasing?deptView=records&tab=purchases",
+    "image": "website/assets/dept-purchasing.jpg",
+    "steps": [
+      {
+        "title": "Check the stock and request",
+        "action": "Open Purchasing → Records & tools → Inventory or Purchases. Confirm quantity, item and related maintenance requirement.",
+        "field": "Request",
+        "value": "Replacement part · 1 required",
+        "status": "Stock short"
+      },
+      {
+        "title": "Review supplier and approval",
+        "action": "Check Suppliers and record the quotation and request. Keep the approval decision and expected delivery date with the purchase.",
+        "field": "Purchase",
+        "value": "Supplier quote + approved quantity",
+        "status": "Awaiting approval"
+      },
+      {
+        "title": "Check delivery and record movement",
+        "action": "Verify the received quantity and condition against the approved order. Record the stock movement and notify engineering of availability.",
+        "field": "Receipt",
+        "value": "Quantity and receiving check recorded",
+        "status": "Received"
+      }
+    ]
+  },
+  {
+    "id": "security",
+    "group": "Security",
+    "title": "Follow a public-area spill report",
+    "scenario": "A staff member reports a spill in the hotel lobby.",
+    "dep": "security",
+    "route": "/owner/#/azure/departments/security?deptView=records&tab=incidents",
+    "image": "website/assets/dept-security.jpg",
+    "steps": [
+      {
+        "title": "Report the hazard",
+        "action": "Follow immediate site safety procedures. Record location, severity and immediate protective action using the incident workflow.",
+        "field": "Incident",
+        "value": "Lobby entrance · spill",
+        "status": "Open"
+      },
+      {
+        "title": "Coordinate the response",
+        "action": "Open Security → Records & tools → Incidents. Review named responder and assign clean-up/checks with a due time.",
+        "field": "Response",
+        "value": "Housekeeping notified; area protected",
+        "status": "In progress"
+      },
+      {
+        "title": "Check before closure",
+        "action": "Record the response and evidence. An authorized reviewer confirms the area is safe according to site procedures; keep the closure history.",
+        "field": "Review",
+        "value": "Clean-up and inspection evidence",
+        "status": "Awaiting review"
+      }
+    ]
+  },
+  {
+    "id": "it",
+    "group": "Information technology",
+    "title": "Restore a failed reception workstation",
+    "scenario": "A front desk employee reports a workstation that cannot access the booking system.",
+    "dep": "it",
+    "route": "/owner/#/azure/departments/it?deptView=tasks",
+    "image": "website/assets/dept-it.jpg",
+    "steps": [
+      {
+        "title": "Record symptoms and asset",
+        "action": "Open the IT department's Tasks or the employee's issue report. Record the affected device, symptom and business impact without collecting passwords.",
+        "field": "Support request",
+        "value": "Reception workstation · booking access",
+        "status": "Open"
+      },
+      {
+        "title": "Assign the investigation",
+        "action": "Select the responsible IT employee, due time and diagnostic checks. Record progress and any dependency; arrange an approved workaround if needed.",
+        "field": "Assignment",
+        "value": "Investigate approved system access",
+        "status": "In progress"
+      },
+      {
+        "title": "Verify the result",
+        "action": "Have the requesting team confirm service is restored. Submit the result and review evidence before closing the task.",
+        "field": "Result",
+        "value": "Front office confirms access",
+        "status": "Awaiting review"
+      }
+    ]
+  },
+  {
+    "id": "management",
+    "group": "Hotel leadership",
+    "title": "Turn the morning report into accountable actions",
+    "scenario": "The morning review identifies an overdue repair and a sales target gap.",
+    "dep": "management",
+    "route": "/owner/#/azure/departments/management?deptView=overview",
+    "image": "assets/previews/hotel-owner-13.jpg",
+    "steps": [
+      {
+        "title": "Find the biggest exceptions",
+        "action": "Open Today and the department goal's Attention shortcut. Review overdue work, owners and the source figures.",
+        "field": "Morning review",
+        "value": "Repair overdue; sales follow-up due",
+        "status": "Needs decision"
+      },
+      {
+        "title": "Assign the next actions",
+        "action": "Open Tasks. Set one responsible person, expected result, due time and reviewer for each action. Keep the task linked to the goal.",
+        "field": "Action plan",
+        "value": "Engineering repair + commercial follow-up",
+        "status": "Assigned"
+      },
+      {
+        "title": "Review and close the loop",
+        "action": "Review submissions and daily updates. Accept verified results or return work with a reason. Use Reports to review the next day's exceptions.",
+        "field": "Decision history",
+        "value": "Accepted work and outstanding blockers",
+        "status": "Reviewed"
+      }
+    ]
+  },
+  {
+    "id": "energy",
+    "group": "Energy & utilities",
+    "title": "Investigate an unusual water reading",
+    "scenario": "The hotel's recorded water consumption rises unexpectedly.",
+    "dep": "energy",
+    "route": "/owner/#/azure/departments/energy?tab=readings",
+    "image": "website/assets/dept-engineering.jpg",
+    "steps": [
+      {
+        "title": "Inspect the reading",
+        "action": "Open Energy & water → Readings. Check the meter, time and previous reading; distinguish a recording error from a genuine increase.",
+        "field": "Meter",
+        "value": "Illustrative reading above expected range",
+        "status": "Exception"
+      },
+      {
+        "title": "Assign an investigation",
+        "action": "Record a task for the responsible technician. Inspect the relevant area and record the finding without assuming a leak before verification.",
+        "field": "Work order",
+        "value": "Check meter and potential causes",
+        "status": "Assigned"
+      },
+      {
+        "title": "Review the outcome",
+        "action": "Compare the corrected or subsequent readings with the initial exception. Record the cause and follow-up action.",
+        "field": "Result",
+        "value": "Verified reading and explanation",
+        "status": "Review complete"
+      }
+    ]
+  },
+  {
+    "id": "tasks",
+    "group": "Work & objectives",
+    "title": "Assign work and review the result",
+    "scenario": "A goal requires a named task rather than another status meeting.",
+    "dep": "management",
+    "route": "/owner/#/group/work",
+    "image": "assets/previews/hotel-owner-13.jpg",
+    "steps": [
+      {
+        "title": "Write a clear assignment",
+        "action": "Open Tasks and choose the assignment action. Record the result, responsible employee, due date, checklist and reviewer.",
+        "field": "Task",
+        "value": "Prepare weekend group booking brief",
+        "status": "Assigned"
+      },
+      {
+        "title": "Submit the evidence",
+        "action": "In the employee view, open the assignment, complete the requested checks and submit the outcome or report a blocker.",
+        "field": "Evidence",
+        "value": "Brief and confirmed group requirements",
+        "status": "Awaiting review"
+      },
+      {
+        "title": "Make a review decision",
+        "action": "Open the task in management. Accept a verified result or return with a specific correction. Same-origin demo work is browser-local.",
+        "field": "Review",
+        "value": "Accepted or returned with reason",
+        "status": "Review recorded"
+      }
+    ]
+  },
+  {
+    "id": "ask-orbit",
+    "group": "Ask ORBIT",
+    "title": "Get an answer backed by a record",
+    "scenario": "An owner wants to know who is on leave without calling HR.",
+    "dep": "overview",
+    "route": "/owner/#/group/home",
+    "image": "assets/previews/hotel-owner-13.jpg",
+    "steps": [
+      {
+        "title": "Ask the question",
+        "action": "Open Ask ORBIT. Type a supported record question such as “Who is on leave today?”",
+        "field": "Question",
+        "value": "Who is on leave today?",
+        "status": "Submitted"
+      },
+      {
+        "title": "Inspect the supporting source",
+        "action": "Read the answer and open the source link to check the names, dates and coverage. A missing record is not a confirmed zero.",
+        "field": "Source",
+        "value": "Leave and coverage records",
+        "status": "Verify"
+      },
+      {
+        "title": "Use the answer",
+        "action": "If coverage is unresolved, assign a follow-up to the responsible team. The demo assistant answers supported records; broad AI needs a configured service.",
+        "field": "Next action",
+        "value": "Review coverage with People & culture",
+        "status": "Follow-up"
+      }
+    ]
+  },
+  {
+    "id": "park",
+    "group": "Theme parks",
+    "title": "Submit and review a maintenance assignment",
+    "scenario": "Sunhaven Adventure Park has an inspection record awaiting follow-up.",
+    "dep": "park",
+    "route": "/themepark/#park-demo",
+    "image": "assets/media/industries/attractions-explorer-102.jpg",
+    "steps": [
+      {
+        "title": "Choose Engineering",
+        "action": "In the fictional park workspace, select Engineering and review the preventive maintenance goal.",
+        "field": "Goal",
+        "value": "27 of 32 jobs recorded",
+        "status": "5 remaining"
+      },
+      {
+        "title": "Submit as employee",
+        "action": "Select Employee. Start “Record filter service evidence”, then choose Submit for review in the sample workspace.",
+        "field": "Task",
+        "value": "Record filter service evidence",
+        "status": "Awaiting review"
+      },
+      {
+        "title": "Review as management",
+        "action": "Switch to Management and select Accept on the submitted task. This is a fictional browser-local workflow, not authorization to operate an attraction.",
+        "field": "Review",
+        "value": "Sample task accepted",
+        "status": "Accepted"
+      }
+    ]
+  }
+]
