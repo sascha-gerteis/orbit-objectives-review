@@ -1,0 +1,212 @@
+[
+  {
+    "file": "01-owner.mp4",
+    "title": "The whole hotel, in view.",
+    "sub": "From the property portfolio to the work that needs attention today.",
+    "duration": 45,
+    "size": 1804193,
+    "evidence": [
+      {
+        "route": "/orbit-objectives-review/owner/#/group/home",
+        "visible": "Skip to content\nORBIT\nHOSPITALITY\nOWNER VIEW\nToday\nPeople\nDepartments\nSales & Marketing\nMoney\nReports\nAsk ORBIT\nYour hotel assistant\nOwner\nPreferences & connections\nAll hotels\nHarbour City\nAzure Bay\nGrand Meridian\n?\nFictional demo\nSearch records\n⌘ K\nEN / ไทย\nW",
+        "requestedSection": "The essentials"
+      },
+      {
+        "route": "/orbit-objectives-review/owner/#/group/people?tab=organization",
+        "visible": "Skip to content\nORBIT\nHOSPITALITY\nOWNER VIEW\nToday\nPeople\nDepartments\nSales & Marketing\nMoney\nReports\nAsk ORBIT\nYour hotel assistant\nOwner\nPreferences & connections\nAll hotels\nHarbour City\nAzure Bay\nGrand Meridian\n?\nFictional demo\nSearch records\n⌘ K\nEN / ไทย\nW",
+        "requestedSection": "Organization"
+      },
+      {
+        "route": "/orbit-objectives-review/owner/#/group/work",
+        "visible": "Skip to content\nORBIT\nHOSPITALITY\nOWNER VIEW\nToday\nPeople\nDepartments\nSales & Marketing\nMoney\nReports\nAsk ORBIT\nYour hotel assistant\nOwner\nPreferences & connections\nAll hotels\nHarbour City\nAzure Bay\nGrand Meridian\n?\nFictional demo\nSearch records\n⌘ K\nEN / ไทย\nW",
+        "requestedSection": "Tasks"
+      },
+      {
+        "route": "/orbit-objectives-review/owner/#/group/reports",
+        "visible": "Skip to content\nORBIT\nHOSPITALITY\nOWNER VIEW\nToday\nPeople\nDepartments\nSales & Marketing\nMoney\nReports\nAsk ORBIT\nYour hotel assistant\nOwner\nPreferences & connections\nAll hotels\nHarbour City\nAzure Bay\nGrand Meridian\n?\nFictional demo\nSearch records\n⌘ K\nEN / ไทย\nW",
+        "requestedSection": "Reports"
+      }
+    ],
+    "jsErrors": []
+  },
+  {
+    "file": "02-team.mp4",
+    "title": "A clear day for every employee.",
+    "sub": "Different roles, the same operating picture.",
+    "duration": 54,
+    "size": 1944205,
+    "evidence": [
+      {
+        "route": "/orbit-objectives-review/team/#/azure/staff?staff=person-0158&tab=today",
+        "visible": "Skip to content\nO\nORBIT\nTEAM\nKanya Charoen\nSales Executive 2\nToday\nMy Tools\nSchedule\nMy Team\nAsk ORBIT\nReport an issue\nAccount & workspace\nSwitch person\nRole preview · fictional data\nMy workspace\nAzure Bay\n?\nAsk ORBIT\nReport an issue\nUpdates\nEN / ไทย\nSwitch\nWe",
+        "requestedSection": "Today"
+      },
+      {
+        "route": "/orbit-objectives-review/team/#/azure/staff?staff=person-0158&tab=operations",
+        "visible": "Skip to content\nO\nORBIT\nTEAM\nKanya Charoen\nSales Executive 2\nToday\nMy Tools\nSchedule\nMy Team\nAsk ORBIT\nReport an issue\nAccount & workspace\nSwitch person\nRole preview · fictional data\nMy workspace\nAzure Bay\n?\nAsk ORBIT\nReport an issue\nUpdates\nEN / ไทย\nSwitch\nWe",
+        "requestedSection": "My Department"
+      },
+      {
+        "route": "/orbit-objectives-review/team/#/azure/staff?staff=person-0069&tab=operations",
+        "visible": "Skip to content\nO\nORBIT\nTEAM\nSomsak Wongchai\nExecutive Housekeeper\nToday\nMy Tools\nSchedule\nMy Team\nAsk ORBIT\nReport an issue\nAccount & workspace\nSwitch person\nRole preview · fictional data\nMy workspace\nAzure Bay\n?\nAsk ORBIT\nReport an issue\nUpdates\nEN / ไทย\nSwi",
+        "requestedSection": "Housekeeping"
+      },
+      {
+        "route": "/orbit-objectives-review/team/#/azure/staff?staff=person-0100&tab=operations",
+        "visible": "Skip to content\nO\nORBIT\nTEAM\nKanokwan Kamol\nChief Engineer\nToday\nMy Tools\nSchedule\nMy Team\nAsk ORBIT\nReport an issue\nAccount & workspace\nSwitch person\nRole preview · fictional data\nMy workspace\nAzure Bay\n?\nAsk ORBIT\nReport an issue\nUpdates\nEN / ไทย\nSwitch\nWebs",
+        "requestedSection": "Engineering"
+      }
+    ],
+    "jsErrors": []
+  },
+  {
+    "file": "03-rooms.mp4",
+    "title": "From arrival to room readiness.",
+    "sub": "Front office and housekeeping work with the same operating context.",
+    "duration": 54,
+    "size": 1865704,
+    "evidence": [
+      {
+        "route": "/orbit-objectives-review/owner/#/azure/departments/rooms?deptView=records&tab=reservations",
+        "visible": "Skip to content\nORBIT\nHOSPITALITY\nOWNER VIEW\nToday\nPeople\nDepartments\nSales & Marketing\nMoney\nReports\nAsk ORBIT\nYour hotel assistant\nOwner\nPreferences & connections\nAll hotels\nHarbour City\nAzure Bay\nGrand Meridian\n?\nFictional demo\nSearch records\n⌘ K\nEN / ไทย\nW",
+        "requestedSection": "Reservations"
+      },
+      {
+        "route": "/orbit-objectives-review/owner/#/azure/departments/rooms?deptView=records&tab=rooms",
+        "visible": "Skip to content\nORBIT\nHOSPITALITY\nOWNER VIEW\nToday\nPeople\nDepartments\nSales & Marketing\nMoney\nReports\nAsk ORBIT\nYour hotel assistant\nOwner\nPreferences & connections\nAll hotels\nHarbour City\nAzure Bay\nGrand Meridian\n?\nFictional demo\nSearch records\n⌘ K\nEN / ไทย\nW",
+        "requestedSection": "Rooms"
+      },
+      {
+        "route": "/orbit-objectives-review/owner/#/azure/departments/housekeeping?deptView=records&tab=schedule",
+        "visible": "Skip to content\nORBIT\nHOSPITALITY\nOWNER VIEW\nToday\nPeople\nDepartments\nSales & Marketing\nMoney\nReports\nAsk ORBIT\nYour hotel assistant\nOwner\nPreferences & connections\nAll hotels\nHarbour City\nAzure Bay\nGrand Meridian\n?\nFictional demo\nSearch records\n⌘ K\nEN / ไทย\nW",
+        "requestedSection": "Schedule"
+      },
+      {
+        "route": "/orbit-objectives-review/team/#/azure/staff?staff=person-0069&tab=operations",
+        "visible": "Skip to content\nO\nORBIT\nTEAM\nSomsak Wongchai\nExecutive Housekeeper\nToday\nMy Tools\nSchedule\nMy Team\nAsk ORBIT\nReport an issue\nAccount & workspace\nSwitch person\nRole preview · fictional data\nMy workspace\nAzure Bay\n?\nAsk ORBIT\nReport an issue\nUpdates\nEN / ไทย\nSwi",
+        "requestedSection": "My Department"
+      }
+    ],
+    "jsErrors": []
+  },
+  {
+    "file": "04-engineering.mp4",
+    "title": "A fault is not a lost message.",
+    "sub": "Track maintenance, parts and the responsibility for the next action.",
+    "duration": 45,
+    "size": 1674804,
+    "evidence": [
+      {
+        "route": "/orbit-objectives-review/owner/#/azure/departments/engineering?deptView=records&tab=workorders",
+        "visible": "Skip to content\nORBIT\nHOSPITALITY\nOWNER VIEW\nToday\nPeople\nDepartments\nSales & Marketing\nMoney\nReports\nAsk ORBIT\nYour hotel assistant\nOwner\nPreferences & connections\nAll hotels\nHarbour City\nAzure Bay\nGrand Meridian\n?\nFictional demo\nSearch records\n⌘ K\nEN / ไทย\nW",
+        "requestedSection": "Work orders"
+      },
+      {
+        "route": "/orbit-objectives-review/owner/#/azure/departments/engineering?deptView=records&tab=preventive",
+        "visible": "Skip to content\nORBIT\nHOSPITALITY\nOWNER VIEW\nToday\nPeople\nDepartments\nSales & Marketing\nMoney\nReports\nAsk ORBIT\nYour hotel assistant\nOwner\nPreferences & connections\nAll hotels\nHarbour City\nAzure Bay\nGrand Meridian\n?\nFictional demo\nSearch records\n⌘ K\nEN / ไทย\nW",
+        "requestedSection": "Preventive plan"
+      },
+      {
+        "route": "/orbit-objectives-review/owner/#/azure/departments/engineering?deptView=records&tab=equipment",
+        "visible": "Skip to content\nORBIT\nHOSPITALITY\nOWNER VIEW\nToday\nPeople\nDepartments\nSales & Marketing\nMoney\nReports\nAsk ORBIT\nYour hotel assistant\nOwner\nPreferences & connections\nAll hotels\nHarbour City\nAzure Bay\nGrand Meridian\n?\nFictional demo\nSearch records\n⌘ K\nEN / ไทย\nW",
+        "requestedSection": "Assets"
+      },
+      {
+        "route": "/orbit-objectives-review/owner/#/azure/departments/purchasing?deptView=records&tab=purchases",
+        "visible": "Skip to content\nORBIT\nHOSPITALITY\nOWNER VIEW\nToday\nPeople\nDepartments\nSales & Marketing\nMoney\nReports\nAsk ORBIT\nYour hotel assistant\nOwner\nPreferences & connections\nAll hotels\nHarbour City\nAzure Bay\nGrand Meridian\n?\nFictional demo\nSearch records\n⌘ K\nEN / ไทย\nW",
+        "requestedSection": "Purchases"
+      }
+    ],
+    "jsErrors": []
+  },
+  {
+    "file": "05-commercial.mp4",
+    "title": "Every opportunity has a next step.",
+    "sub": "Sales, marketing and guest-facing work, visible in one place.",
+    "duration": 54,
+    "size": 2008497,
+    "evidence": [
+      {
+        "route": "/orbit-objectives-review/owner/#/azure/departments/commercial?deptView=records&tab=leads",
+        "visible": "Skip to content\nORBIT\nHOSPITALITY\nOWNER VIEW\nToday\nPeople\nDepartments\nSales & Marketing\nMoney\nReports\nAsk ORBIT\nYour hotel assistant\nOwner\nPreferences & connections\nAll hotels\nHarbour City\nAzure Bay\nGrand Meridian\n?\nFictional demo\nSearch records\n⌘ K\nEN / ไทย\nW",
+        "requestedSection": "Sales pipeline"
+      },
+      {
+        "route": "/orbit-objectives-review/team/#/azure/staff?staff=person-0158&tab=operations",
+        "visible": "Skip to content\nO\nORBIT\nTEAM\nKanya Charoen\nSales Executive 2\nToday\nMy Tools\nSchedule\nMy Team\nAsk ORBIT\nReport an issue\nAccount & workspace\nSwitch person\nRole preview · fictional data\nMy workspace\nAzure Bay\n?\nAsk ORBIT\nReport an issue\nUpdates\nEN / ไทย\nSwitch\nWe",
+        "requestedSection": "Sales workspace"
+      },
+      {
+        "route": "/orbit-objectives-review/owner/#/azure/departments/commercial?deptView=records&tab=campaigns",
+        "visible": "Skip to content\nORBIT\nHOSPITALITY\nOWNER VIEW\nToday\nPeople\nDepartments\nSales & Marketing\nMoney\nReports\nAsk ORBIT\nYour hotel assistant\nOwner\nPreferences & connections\nAll hotels\nHarbour City\nAzure Bay\nGrand Meridian\n?\nFictional demo\nSearch records\n⌘ K\nEN / ไทย\nW",
+        "requestedSection": "Campaigns"
+      },
+      {
+        "route": "/orbit-objectives-review/owner/#/azure/departments/guest?deptView=records&tab=events",
+        "visible": "Skip to content\nORBIT\nHOSPITALITY\nOWNER VIEW\nToday\nPeople\nDepartments\nSales & Marketing\nMoney\nReports\nAsk ORBIT\nYour hotel assistant\nOwner\nPreferences & connections\nAll hotels\nHarbour City\nAzure Bay\nGrand Meridian\n?\nFictional demo\nSearch records\n⌘ K\nEN / ไทย\nW",
+        "requestedSection": "Events"
+      }
+    ],
+    "jsErrors": []
+  },
+  {
+    "file": "06-finance.mp4",
+    "title": "Understand the result and the plan.",
+    "sub": "Inspect actual records, planning assumptions and employee benefit controls.",
+    "duration": 45,
+    "size": 1703733,
+    "evidence": [
+      {
+        "route": "/orbit-objectives-review/owner/#/azure/departments/finance?tab=forecast",
+        "visible": "Skip to content\nORBIT\nHOSPITALITY\nOWNER VIEW\nToday\nPeople\nDepartments\nSales & Marketing\nMoney\nReports\nAsk ORBIT\nYour hotel assistant\nOwner\nPreferences & connections\nAll hotels\nHarbour City\nAzure Bay\nGrand Meridian\n?\nFictional demo\nSearch records\n⌘ K\nEN / ไทย\nW",
+        "requestedSection": "Forecast"
+      },
+      {
+        "route": "/orbit-objectives-review/owner/#/city/departments/finance?tab=foc",
+        "visible": "Skip to content\nORBIT\nHOSPITALITY\nOWNER VIEW\nToday\nPeople\nDepartments\nSales & Marketing\nMoney\nReports\nAsk ORBIT\nYour hotel assistant\nOwner\nPreferences & connections\nAll hotels\nHarbour City\nAzure Bay\nGrand Meridian\n?\nFictional demo\nSearch records\n⌘ K\nEN / ไทย\nW",
+        "requestedSection": "Staff FOC"
+      },
+      {
+        "route": "/orbit-objectives-review/owner/#/city/departments/finance?tab=service-charge",
+        "visible": "Skip to content\nORBIT\nHOSPITALITY\nOWNER VIEW\nToday\nPeople\nDepartments\nSales & Marketing\nMoney\nReports\nAsk ORBIT\nYour hotel assistant\nOwner\nPreferences & connections\nAll hotels\nHarbour City\nAzure Bay\nGrand Meridian\n?\nFictional demo\nSearch records\n⌘ K\nEN / ไทย\nW",
+        "requestedSection": "Service charge"
+      },
+      {
+        "route": "/orbit-objectives-review/owner/#/group/people?tab=leave",
+        "visible": "Skip to content\nORBIT\nHOSPITALITY\nOWNER VIEW\nToday\nPeople\nDepartments\nSales & Marketing\nMoney\nReports\nAsk ORBIT\nYour hotel assistant\nOwner\nPreferences & connections\nAll hotels\nHarbour City\nAzure Bay\nGrand Meridian\n?\nFictional demo\nSearch records\n⌘ K\nEN / ไทย\nW",
+        "requestedSection": "Leave & coverage"
+      }
+    ],
+    "jsErrors": []
+  },
+  {
+    "file": "07-operations.mp4",
+    "title": "The departments behind every stay.",
+    "sub": "See how guest services, food, stock and security are organized.",
+    "duration": 45,
+    "size": 2061886,
+    "evidence": [
+      {
+        "route": "/orbit-objectives-review/owner/#/azure/departments/guest?deptView=records&tab=requests",
+        "visible": "Skip to content\nORBIT\nHOSPITALITY\nOWNER VIEW\nToday\nPeople\nDepartments\nSales & Marketing\nMoney\nReports\nAsk ORBIT\nYour hotel assistant\nOwner\nPreferences & connections\nAll hotels\nHarbour City\nAzure Bay\nGrand Meridian\n?\nFictional demo\nSearch records\n⌘ K\nEN / ไทย\nW",
+        "requestedSection": "Requests"
+      },
+      {
+        "route": "/orbit-objectives-review/owner/#/azure/departments/food?deptView=records&tab=menu",
+        "visible": "Skip to content\nORBIT\nHOSPITALITY\nOWNER VIEW\nToday\nPeople\nDepartments\nSales & Marketing\nMoney\nReports\nAsk ORBIT\nYour hotel assistant\nOwner\nPreferences & connections\nAll hotels\nHarbour City\nAzure Bay\nGrand Meridian\n?\nFictional demo\nSearch records\n⌘ K\nEN / ไทย\nW",
+        "requestedSection": "Menu"
+      },
+      {
+        "route": "/orbit-objectives-review/owner/#/azure/departments/purchasing?deptView=records&tab=inventory",
+        "visible": "Skip to content\nORBIT\nHOSPITALITY\nOWNER VIEW\nToday\nPeople\nDepartments\nSales & Marketing\nMoney\nReports\nAsk ORBIT\nYour hotel assistant\nOwner\nPreferences & connections\nAll hotels\nHarbour City\nAzure Bay\nGrand Meridian\n?\nFictional demo\nSearch records\n⌘ K\nEN / ไทย\nW",
+        "requestedSection": "Inventory"
+      },
+      {
+        "route": "/orbit-objectives-review/owner/#/azure/departments/security?deptView=records&tab=incidents",
+        "visible": "Skip to content\nORBIT\nHOSPITALITY\nOWNER VIEW\nToday\nPeople\nDepartments\nSales & Marketing\nMoney\nReports\nAsk ORBIT\nYour hotel assistant\nOwner\nPreferences & connections\nAll hotels\nHarbour City\nAzure Bay\nGrand Meridian\n?\nFictional demo\nSearch records\n⌘ K\nEN / ไทย\nW",
+        "requestedSection": "Incidents"
+      }
+    ],
+    "jsErrors": []
+  }
+]
